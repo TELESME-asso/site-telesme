@@ -109,3 +109,9 @@ footer img{width:64px;margin-bottom:10px;background:#FAF3E9;border-radius:12px;p
 .gallery figcaption{font-size:15px;margin-top:8px;color:var(--soft)}
 .gallery figcaption b{display:block;color:var(--br);font-size:14px}
 @media(max-width:640px){.gallery{grid-auto-columns:82%}}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chip{border:1.5px solid var(--line);background:var(--paper);color:var(--ink);border-radius:999px;padding:8px 16px;font:600 14.5px Manrope,sans-serif;cursor:pointer}
+.chip.on{background:var(--navy);border-color:var(--navy);color:#fff}
+.tag{display:inline-block;color:#fff;font-size:12.5px;font-weight:700;padding:2px 10px;border-radius:999px;margin-right:6px}
+.actu h3{font-size:22px}
+.actu .when{display:flex;align-items:center;flex-wrap:wrap;gap:4px}
