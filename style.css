@@ -1,0 +1,101 @@
+/* VOICE warm and serious: an association de soins palliatifs in Moselle
+   IDEA the TELESME sun: warm concentric rings, as on the logo and the poster
+   PICTURE real photos of the association framed by the sun rings
+   COLOUR cream ground, navy ink, orange #EF7A28 leading, amber #F5A23C support
+   TYPE Newsreader (titles) + Manrope (text), Pinyon Script only for "Prendre soin"
+   LAYOUT laptop: text left, photo in the sun right; phone: title, photo, text */
+:root{color-scheme:light dark;--bg:light-dark(#FAF3E9,#111829);--paper:light-dark(#FFFFFF,#18213A);--ink:light-dark(#16213D,#F3EEE6);--soft:light-dark(#4A5470,#B9C0D2);--or:#EF7A28;--am:#F5A23C;--br:light-dark(#9A4410,#F5A23C);--line:light-dark(#EADDC8,#2C3756);--tint:light-dark(#FCE7CF,#2A2B3A);--navy:#16213D}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--br)}
+img{max-width:100%;display:block}
+h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(40px,5.6vw,66px)}
+h2{font-size:clamp(30px,3.8vw,42px);margin-bottom:14px}
+h3{font-size:23px;margin-bottom:8px}
+p{margin:0 0 12px}
+.wrap{max-width:1180px;margin:0 auto}
+.band{padding-block:clamp(44px,6vw,88px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.band.tight{padding-block:clamp(32px,4vw,56px)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 93%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding:10px max(5vw,16px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:10px 20px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-weight:800;letter-spacing:.3em;font-size:18px}
+.brand img{width:38px;height:38px;object-fit:contain}
+nav{display:flex;flex-wrap:wrap;gap:2px 18px;font-size:15px;font-weight:600}
+nav a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a[aria-current]{border-color:var(--or)}
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:48px;align-items:center;position:relative}
+.sunphoto{position:relative;aspect-ratio:1;max-width:520px;width:100%;justify-self:center}
+.sunphoto::before{content:"";position:absolute;inset:-7%;border-radius:50%;background:radial-gradient(circle,var(--or) 0 58%,var(--am) 58% 66%,transparent 66% 69%,#F3CF9E 69% 69.6%,transparent 69.6%)}
+.sunphoto img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:50%;border:8px solid var(--bg)}
+.script{font-family:'Pinyon Script',cursive;font-size:clamp(44px,5.4vw,66px);color:var(--or);display:block;line-height:1.15}
+.lead{font-size:19px;color:var(--soft);max-width:36em;margin-top:14px}
+.quote{font-family:Newsreader,serif;font-style:italic;font-size:21px;line-height:1.45;border-left:3px solid var(--or);padding-left:18px;margin:18px 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;font-size:15.5px}
+.btn.main{background:var(--or);color:#fff}
+.btn.main:hover{background:#d8661a}
+.btn.ghost{border:1.5px solid currentColor;color:var(--ink)}
+.event{background:var(--navy);color:#fff;border-radius:18px;padding:clamp(22px,3vw,34px)}
+.event .kick{color:var(--am);font-weight:700;font-size:14px}
+.event h3{font-size:clamp(26px,3vw,34px);margin:8px 0 6px;color:#fff}
+.event .sub{font-family:Newsreader,serif;font-style:italic;color:#D6DBE7;font-size:19px}
+.event p{color:#C9CFDD}
+.event .btn.main{background:var(--am);color:var(--navy)}
+.date{display:flex;gap:18px;align-items:center;margin:18px 0;padding-block:14px;border-block:1px solid #36425F}
+.date b{font-family:Newsreader,serif;font-weight:400;font-size:64px;line-height:.9;color:var(--am)}
+.date span{color:#C9CFDD;font-size:14.5px;display:block}
+.date strong{display:block;color:#fff;font-size:18px}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,64px);align-items:center}
+.split.top{align-items:start}
+.photo{border-radius:18px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px}
+.card .when{color:var(--br);font-weight:700;font-size:14px;margin-bottom:6px}
+.num{font-family:Newsreader,serif;font-size:40px;line-height:1;color:var(--or);margin-bottom:10px}
+.alt{background:var(--paper);border-block:1px solid var(--line)}
+.warm{background:var(--tint)}
+.dark{background:var(--navy);color:#F3EEE6}
+.dark h2,.dark h3{color:#fff}
+.dark p{color:#C9CFDD}
+.dark a{color:var(--am)}
+.dark .btn.main{background:var(--am);color:var(--navy)}
+.dark .btn.ghost{color:#fff}
+.dims{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.dims span{background:var(--tint);padding:6px 14px;border-radius:999px;font-size:14.5px;font-weight:600}
+.pagehead{padding-bottom:clamp(28px,4vw,48px);overflow:hidden}
+@media(max-width:900px){.sunphoto{width:84%}}
+.pagehead .lead{max-width:44em}
+details{background:var(--paper);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}
+summary{cursor:pointer;padding:18px 22px;font-family:Newsreader,serif;font-size:22px;list-style:none;display:flex;gap:14px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary b{color:var(--or);font-weight:500;min-width:1.2em}
+summary::after{content:"+";margin-left:auto;color:var(--or);font-family:Manrope,sans-serif;font-size:24px}
+details[open] summary::after{content:"–"}
+details>div{padding:0 22px 18px 56px}
+ul.clean{padding-left:20px;margin:0 0 12px}
+ul.clean li{margin-bottom:6px}
+.timeline{list-style:none;padding:0;margin:0}
+.timeline li{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.timeline li>b{font-family:Newsreader,serif;font-weight:500;font-size:19px;color:var(--br);white-space:nowrap}
+.timeline strong{display:block}
+.timeline span{color:var(--soft);font-size:15px}
+.docs{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px}
+.docs a{display:flex;gap:10px;align-items:flex-start;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--paper);text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
+.docs a::before{content:"PDF";flex:none;font-size:11px;font-weight:800;color:#fff;background:var(--or);border-radius:4px;padding:2px 5px;margin-top:2px}
+.note{font-size:14.5px;color:var(--soft);font-style:italic}
+.big66{font-family:Newsreader,serif;font-size:clamp(72px,10vw,120px);line-height:.9;color:var(--am)}
+footer{background:#0E1527;color:#C9CFDD;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr 1fr 1fr;gap:28px}
+footer a{color:var(--am)}
+footer h4{color:#fff;margin:0 0 8px;font-size:16px}
+footer img{width:64px;margin-bottom:10px;background:#FAF3E9;border-radius:12px;padding:6px}
+.legal{border-top:1px solid #2C3756;margin-top:28px;padding-top:16px;font-size:13.5px;grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px 18px}
+@media(max-width:900px){.hero .wrap,.split,.grid3,.grid4,footer .wrap{grid-template-columns:minmax(0,1fr)}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}.sunphoto{max-width:380px}.hero .sunphoto{order:-1}}
+@media(max-width:640px){.grid2,.docs,.grid4{grid-template-columns:minmax(0,1fr)}nav{font-size:14px;gap:0 14px}.timeline li{grid-template-columns:minmax(0,1fr);gap:2px}details>div{padding:0 18px 16px}summary{font-size:19px;padding:16px 18px}}
