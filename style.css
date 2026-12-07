@@ -12,7 +12,7 @@ html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
 a{color:var(--br)}
 img{max-width:100%;display:block}
-h1,h2,h3{font-family:Newsreader,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1,h2,h3{text-wrap:balance;font-family:Newsreader,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0}
 h1{font-size:clamp(40px,5.6vw,66px)}
 h2{font-size:clamp(30px,3.8vw,42px);margin-bottom:14px}
 h3{font-size:23px;margin-bottom:8px}
