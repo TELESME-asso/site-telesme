@@ -126,3 +126,11 @@ footer img{width:64px;margin-bottom:10px;background:#FAF3E9;border-radius:12px;p
 .conte details>.conte-texte{max-width:46em;margin:0 auto;padding:4px 22px 24px}
 .conte h4{font-family:Newsreader,serif;font-weight:500;font-size:24px;line-height:1.2;margin:30px 0 10px}
 @media(max-width:760px){.conte-top,.conte-duo{grid-template-columns:minmax(0,1fr)}}
+.conte{scroll-margin-top:130px}
+.une{background:var(--tint);border-bottom:1px solid var(--line);padding:9px max(5vw,16px)}
+.une a{max-width:1180px;margin:0 auto;display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-size:15.5px;line-height:1.35}
+.une img{width:44px;height:44px;border-radius:50%;border:2px solid var(--or);flex:none}
+.une-tag{background:var(--br);color:light-dark(#fff,#16213D);font-weight:700;font-size:12.5px;padding:3px 11px;border-radius:999px;white-space:nowrap}
+.une-go{color:var(--br);font-weight:800;font-size:19px}
+.une a:hover .une-txt{text-decoration:underline;text-underline-offset:3px}
+@media(max-width:640px){.une a{font-size:14.5px;gap:10px}.une-tag{display:none}.une-go{margin-left:auto}}
