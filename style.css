@@ -134,3 +134,4 @@ footer img{width:64px;margin-bottom:10px;background:#FAF3E9;border-radius:12px;p
 .une-go{color:var(--br);font-weight:800;font-size:19px}
 .une a:hover .une-txt{text-decoration:underline;text-underline-offset:3px}
 @media(max-width:640px){.une a{font-size:14.5px;gap:10px}.une-tag{display:none}.une-go{margin-left:auto}}
+.une-jour{width:44px;height:44px;border-radius:50%;background:var(--navy);border:2px solid var(--or);color:#F5A23C;font:500 22px/40px Newsreader,serif;text-align:center;flex:none}
