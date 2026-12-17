@@ -34,7 +34,7 @@ ORGA = {
     "address": {"@type": "PostalAddress", "streetAddress": "Hôpital de Freyming-Merlebach, 2 rue de France",
                 "postalCode": "57800", "addressLocality": "Freyming-Merlebach", "addressRegion": "Grand Est", "addressCountry": "FR"},
     "areaServed": "Moselle-Est",
-    "sameAs": ["https://www.youtube.com/@TELESME-asso", "https://www.facebook.com/association.telesme",
+    "sameAs": ["https://www.youtube.com/channel/UCmNjUZ9MDdOqMtSrIS0aoPw", "https://www.facebook.com/association.telesme",
                "https://www.linkedin.com/company/association-telesme/"],
 }
 
