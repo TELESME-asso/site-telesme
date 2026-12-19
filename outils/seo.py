@@ -58,7 +58,7 @@ WEBINAIRE = {
 
 # Titres retravaillés (mots que les gens cherchent : soins palliatifs, Moselle, webinaire…)
 TITRES = {
-    "index.html": "TELESME – Soins palliatifs en Moselle-Est | Prendre soin, ensemble",
+    "index.html": "TELESME – Soins palliatifs en Moselle-Est | Les soins palliatifs au cœur de la vie",
     "prendre-soin.html": "Webinaires « Prendre soin » sur les soins palliatifs – TELESME",
     "contact.html": "Contact – TELESME, association de soins palliatifs (Moselle)",
     "ressources.html": "Ressources sur les soins palliatifs et la fin de vie – TELESME",
