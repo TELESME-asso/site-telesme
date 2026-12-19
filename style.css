@@ -137,3 +137,12 @@ footer img{width:64px;height:64px;margin-bottom:10px;border-radius:50%}
 @media(max-width:640px){.une a{font-size:14.5px;gap:10px}.une-tag{display:none}.une-go{margin-left:auto}}
 .une-jour{width:44px;height:44px;border-radius:50%;background:var(--navy);border:2px solid var(--or);color:#F5A23C;font:500 22px/40px Newsreader,serif;text-align:center;flex:none}
 #une{scroll-margin-top:130px}
+/* Accueil : titre un peu plus petit (-13 %) et espacements resserrés pour voir les boutons dès l'arrivée */
+.band.hero{padding-block:clamp(28px,3.2vw,48px)}
+.hero h1{font-size:clamp(35px,4.9vw,57px)}
+.hero .script{margin-top:4px}
+.hero .signature{margin:2px 0 12px}
+.hero .lead{margin-top:0}
+.hero .btns{margin-top:18px}
+@media (min-width:901px){.hero .sunphoto{max-width:min(520px,calc(100vh - 210px))}}
+@media (max-width:480px){.hero .signature{font-size:12px;letter-spacing:.09em}}
