@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=7">
+<link rel="stylesheet" href="style.css?v=8">
 <!--seo-->
 <link rel="canonical" href="https://www.telesme.fr/mentions-legales.html">
 <meta property="og:type" content="website">
@@ -29,8 +29,10 @@
 <body>
 <header><div class="wrap">
 <a class="brand" href="./"><img src="images/logo.webp" width="38" height="38" alt="">TELESME</a>
-<nav aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html">Professionnels</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><span aria-hidden="true"></span></button>
+<nav id="menu-principal" aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html">Professionnels</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
 </div></header>
+<script>(function(){var d=document.documentElement,b=document.querySelector('.menu-toggle'),n=document.getElementById('menu-principal');if(!b||!n)return;d.classList.add('menu-js');function f(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}b.addEventListener('click',function(){f(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){f(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a'))f(false)})})()</script>
 <main>
 <section class="band"><div class="wrap" style="max-width:760px">
 <h1>Mentions légales</h1>

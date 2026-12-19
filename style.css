@@ -146,3 +146,31 @@ footer img{width:64px;height:64px;margin-bottom:10px;border-radius:50%}
 .hero .btns{margin-top:18px}
 @media (min-width:901px){.hero .sunphoto{max-width:min(520px,calc(100vh - 210px))}}
 @media (max-width:480px){.hero .signature{font-size:12px;letter-spacing:.09em}}
+/* Mobile : menu hamburger, photo réduite, espacements resserrés (la version ordinateur n'est pas concernée) */
+.menu-toggle{display:none}
+@media (max-width:760px){
+  header{padding-left:20px;padding-right:20px}
+  header .wrap{flex-wrap:nowrap}
+  html.menu-js .menu-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;flex:none;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);cursor:pointer;padding:0}
+  .menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{display:block;width:20px;height:2px;border-radius:2px;background:currentColor;position:relative;transition:transform .2s,background .2s}
+  .menu-toggle span::before,.menu-toggle span::after{content:"";position:absolute;left:0}
+  .menu-toggle span::before{top:-6px}.menu-toggle span::after{top:6px}
+  .menu-toggle[aria-expanded="true"] span{background:transparent}
+  .menu-toggle[aria-expanded="true"] span::before{transform:translateY(6px) rotate(45deg)}
+  .menu-toggle[aria-expanded="true"] span::after{transform:translateY(-6px) rotate(-45deg)}
+  .menu-toggle:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+  html.menu-js header nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:4px 20px 14px;background:var(--bg);border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.18);max-height:calc(100vh - 70px);overflow-y:auto}
+  html.menu-js header nav.open{display:flex}
+  html.menu-js header nav a{font-size:16px;padding:13px 0;border-bottom:1px solid var(--line)}
+  html.menu-js header nav a:last-child{border-bottom:0}
+  html.menu-js header nav a[aria-current]{color:var(--or);border-color:var(--line)}
+}
+@media (max-width:640px){
+  .band{padding-block:36px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+  .band.hero{padding-block:24px 32px}
+  .hero .wrap{gap:26px}
+  .hero .sunphoto{width:63%;max-width:285px}
+}
+@media (prefers-reduced-motion:reduce){.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{transition:none}}
+
+@media (max-width:359px){.hero .signature{font-size:11px;letter-spacing:.04em}}
