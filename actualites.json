@@ -1,5 +1,21 @@
 [
 {
+"date": "2026-12-16",
+"theme": "Recommandations",
+"titre": "Aide à mourir : la SFAP critique les recommandations de la HAS",
+"texte": "Invitée d'Europe 1, la présidente de la Société française d'accompagnement et de soins palliatifs (SFAP), Ségolène Perruchio, a commenté les recommandations publiées par la HAS le 19 novembre. Selon elle, ces recommandations prévoient qu'un soignant se tienne prêt à intervenir par injection même quand le patient s'administre lui-même la substance par voie orale. Elle craint donc qu'on glisse progressivement de l'auto-administration, prévue comme la règle, vers l'administration par un soignant, prévue comme l'exception. Les décrets d'application de la loi du 18 août 2026 sont attendus en janvier 2027, et elle estime que les premières demandes pourraient arriver dès le début de l'année.",
+"source": "Europe 1",
+"url": "https://www.europe1.fr/societe/fin-de-vie-on-a-un-glissement-important-du-suicide-assiste-vers-leuthanasie-alerte-segolene-perruchio-1259351"
+},
+{
+"date": "2026-12-15",
+"theme": "Lois et décrets",
+"titre": "Soins palliatifs : le financement 2027 jugé peu lisible",
+"texte": "D'après une enquête du Figaro, le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027 ne détaille pas les crédits consacrés aux soins palliatifs, qui sont pour l'essentiel fondus dans l'Ondam. Seules les nouvelles maisons d'accompagnement ont un financement identifié (16 M€, partagés avec d'autres dispositifs). Pour mémoire, la stratégie décennale prévoit 1,1 Md€ supplémentaires d'ici 2034, avec l'objectif d'une unité de soins palliatifs dans chaque département. La SFAP estime que ce manque de détail ne permet pas de distinguer les mesures nouvelles de la hausse naturelle des dépenses.",
+"source": "Santé-Environnement-Politique, d'après Le Figaro",
+"url": "https://environnementsantepolitique.fr/2026/12/15/cinq-mois-apres-ladoption-de-la-loi-sur-laide-a-mourir-le-grand-flou-autour-des-soins-palliatifs/"
+},
+{
 "date": "2026-12-10",
 "theme": "Lois et décrets",
 "titre": "Soins palliatifs : le protocole de coopération médecin – infirmier expert autorisé dans toute la France",
@@ -21,7 +37,9 @@
 "titre": "Aide à mourir : un projet de décret détaille la procédure",
 "texte": "Hospimedia a consulté un projet de décret d'application de la loi du 18 août 2026 relative à l'aide à mourir. Le texte encadre toute la procédure, de la demande jusqu'à l'évaluation a posteriori, et précise le rôle du médecin évaluateur ainsi que ses échanges avec les autres professionnels. Lorsque la personne souhaite bénéficier de soins palliatifs, le médecin évaluateur sollicite une équipe spécialisée. Le projet apporte aussi des précisions sur la clause de conscience des pharmaciens. Il ne s'agit encore que d'un projet : le gouvernement vise une publication des textes réglementaires d'ici janvier 2027.",
 "source": "Hospimedia",
-"url": "https://www.hospimedia.fr/actualite/articles/20261202-politique-de-sante-un-projet-de-decret-detaille"
+"url": "https://www.hospimedia.fr/actualite/articles/20261202-politique-de-sante-un-projet-de-decret-detaille",
+"une": true,
+"une_titre": "Aide à mourir : un projet de décret précise la procédure"
 },
 {
 "date": "2026-11-25",
