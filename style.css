@@ -174,3 +174,47 @@ footer img{width:64px;height:64px;margin-bottom:10px;border-radius:50%}
 @media (prefers-reduced-motion:reduce){.menu-toggle span,.menu-toggle span::before,.menu-toggle span::after{transition:none}}
 
 @media (max-width:359px){.hero .signature{font-size:11px;letter-spacing:.04em}}
+/* Carte des structures de soins palliatifs (structures.html) */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.carte-band{padding-top:0}
+.carte-recherche{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.carte-recherche input{flex:1 1 280px;font:inherit;padding:12px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.carte-recherche input:focus{outline:2px solid var(--or);outline-offset:1px}
+.carte-recherche .btn{border:0;cursor:pointer;font-family:inherit}
+.carte-recherche .btn.ghost{background:transparent;border:1.5px solid currentColor}
+.carte-filtres{border:0;margin:0 0 14px;padding:0;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.carte-chip{display:inline-flex;align-items:center;gap:7px;padding:6px 12px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);font-size:14px;font-weight:700;cursor:pointer;user-select:none}
+.carte-chip input{position:absolute;opacity:0;pointer-events:none}
+.carte-chip:has(input:checked){border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,var(--paper))}
+.carte-chip:has(input:not(:checked)){opacity:.55}
+.carte-chip:has(input:focus-visible){outline:2px solid var(--or);outline-offset:2px}
+.carte-pt{display:inline-block;width:12px;height:12px;border-radius:50%;background:var(--c);border:2px solid #fff;box-shadow:0 0 0 1px var(--c);flex:none}
+.carte-n{font-weight:500;color:var(--soft);font-size:13px}
+.carte-tout{font:inherit;font-size:14px;font-weight:600;background:none;border:0;color:var(--br);text-decoration:underline;cursor:pointer;padding:6px}
+.carte-zone{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:16px;align-items:stretch}
+#carte{height:min(72vh,640px);min-height:420px;border-radius:16px;border:1px solid var(--line);z-index:0;background:#dfe7ec}
+.carte-liste{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;height:min(72vh,640px);min-height:420px;overflow:auto}
+.carte-compte{font-size:14px;color:var(--soft);margin:2px 4px 10px}
+.carte-liste ol{list-style:none;margin:0;padding:0}
+.carte-liste li+li{border-top:1px solid var(--line)}
+.carte-liste li button{all:unset;box-sizing:border-box;display:block;width:100%;padding:10px 6px;cursor:pointer;border-radius:10px}
+.carte-liste li button:hover,.carte-liste li button:focus-visible{background:var(--tint)}
+.carte-nom{display:block;font-weight:700;font-size:14.5px;line-height:1.3}
+.carte-lieu{display:block;font-size:13.5px;color:var(--soft);margin:2px 0 5px}
+.carte-badges{display:flex;flex-wrap:wrap;gap:4px;margin:4px 0}
+.carte-badge{display:inline-block;font-size:11.5px;font-weight:700;letter-spacing:.02em;padding:2px 8px;border-radius:999px;color:#fff;background:var(--c);white-space:nowrap}
+.carte-urgence{margin-top:14px}
+.carte-fiche{font:14px/1.45 Manrope,system-ui,sans-serif;color:#16213D}
+.carte-fiche strong{display:block;font-size:15px;margin-bottom:4px}
+.carte-fiche div{margin-top:4px}
+.carte-fiche a{color:#9A4410}
+.carte-mini{color:#6b7280;font-size:12px}
+.carte-om{display:flex;flex-wrap:wrap;gap:4px;max-width:260px}
+.carte-om button{font:600 12px Manrope,system-ui,sans-serif;background:#fff;color:#16213D;border:1px solid #c9ced8;border-radius:999px;padding:3px 9px;cursor:pointer}
+.carte-om button:hover{background:#FCE7CF}
+.carte-legende dl{margin:0}
+.carte-legende dt{display:flex;align-items:center;gap:9px;font-weight:700;margin-top:12px}
+.carte-legende dt:first-child{margin-top:0}
+.carte-legende dd{margin:2px 0 0 21px;color:var(--soft);font-size:15px}
+.leaflet-container{font-family:Manrope,system-ui,sans-serif}
+@media(max-width:860px){.carte-zone{grid-template-columns:1fr}#carte{height:62vh;min-height:360px}.carte-liste{height:auto;max-height:65vh;min-height:0}}

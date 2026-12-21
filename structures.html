@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Carte des structures de soins palliatifs en France – TELESME</title>
+<meta name="description" content="Carte interactive des structures de soins palliatifs en France : USP, équipes mobiles (EMSP), lits identifiés (LISP), HAD, équipes pédiatriques (ERRSPP) et DAC. Recherche par ville ou code postal.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="lib/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css?v=9">
+<!--seo-->
+<link rel="canonical" href="https://www.telesme.fr/structures.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="TELESME">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://www.telesme.fr/structures.html">
+<meta property="og:title" content="Carte des structures de soins palliatifs en France – TELESME">
+<meta property="og:description" content="Carte interactive des structures de soins palliatifs en France : USP, équipes mobiles (EMSP), lits identifiés (LISP), HAD, équipes pédiatriques (ERRSPP) et DAC. Recherche par ville ou code postal.">
+<meta property="og:image" content="https://www.telesme.fr/images/og-telesme.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "NGO", "@id": "https://www.telesme.fr/#association", "name": "TELESME", "alternateName": "Association TELESME", "description": "Association de promotion et de développement des soins palliatifs en Moselle-Est.", "url": "https://www.telesme.fr/", "logo": "https://www.telesme.fr/images/logo.png", "email": "contact@telesme.fr", "address": {"@type": "PostalAddress", "streetAddress": "Hôpital de Freyming-Merlebach, 2 rue de France", "postalCode": "57800", "addressLocality": "Freyming-Merlebach", "addressRegion": "Grand Est", "addressCountry": "FR"}, "areaServed": "Moselle-Est", "sameAs": ["https://www.youtube.com/channel/UCmNjUZ9MDdOqMtSrIS0aoPw", "https://www.facebook.com/association.telesme", "https://www.linkedin.com/company/association-telesme/"]}, {"@type": "WebPage", "@id": "https://www.telesme.fr/structures.html", "url": "https://www.telesme.fr/structures.html", "name": "Carte des structures de soins palliatifs en France – TELESME", "description": "Carte interactive des structures de soins palliatifs en France : USP, équipes mobiles (EMSP), lits identifiés (LISP), HAD, équipes pédiatriques (ERRSPP) et DAC. Recherche par ville ou code postal.", "inLanguage": "fr", "isPartOf": {"@id": "https://www.telesme.fr/#site"}}, {"@type": "WebSite", "@id": "https://www.telesme.fr/#site", "url": "https://www.telesme.fr/", "name": "TELESME", "publisher": {"@id": "https://www.telesme.fr/#association"}, "inLanguage": "fr"}]}</script>
+<!--/seo-->
+</head>
+<body>
+<header><div class="wrap">
+<a class="brand" href="./"><img src="images/logo.webp" width="38" height="38" alt="">TELESME</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><span aria-hidden="true"></span></button>
+<nav id="menu-principal" aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html">Professionnels</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
+</div></header>
+<script>(function(){var d=document.documentElement,b=document.querySelector('.menu-toggle'),n=document.getElementById('menu-principal');if(!b||!n)return;d.classList.add('menu-js');function f(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}b.addEventListener('click',function(){f(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){f(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a'))f(false)})})()</script>
+<main>
+<section class="band pagehead tight"><div class="wrap">
+<h1>Trouver une structure de soins palliatifs</h1>
+<p class="lead">Unités et équipes mobiles de soins palliatifs, lits identifiés, hospitalisation à domicile, équipes pédiatriques, dispositifs d'appui à la coordination : retrouvez l'offre palliative partout en France, près de chez vous ou près d'un proche.</p>
+</div></section>
+
+<section class="band carte-band"><div class="wrap">
+<form class="carte-recherche" id="carte-recherche" role="search">
+<label for="carte-q" class="sr">Ville, code postal, département ou nom d'établissement</label>
+<input id="carte-q" type="search" placeholder="Ville, code postal, département ou établissement" autocomplete="off">
+<button class="btn main" type="submit">Rechercher</button>
+<button class="btn ghost" type="button" id="carte-moi">Autour de moi</button>
+</form>
+<fieldset class="carte-filtres" id="carte-filtres"><legend class="sr">Types de structures affichées</legend></fieldset>
+
+<div class="carte-zone">
+<div id="carte" role="region" aria-label="Carte des structures de soins palliatifs"></div>
+<aside class="carte-liste" aria-live="polite">
+<p class="carte-compte" id="carte-compte">Chargement des structures…</p>
+<ol id="carte-resultats"></ol>
+</aside>
+</div>
+<p class="note carte-urgence">En cas d'urgence vitale, appelez le <strong>15</strong> (ou le 112). L'accès à une unité ou à une équipe de soins palliatifs se fait le plus souvent à la demande du médecin traitant ou du médecin hospitalier : n'hésitez pas à lui en parler.</p>
+</div></section>
+
+<section class="band alt"><div class="wrap split top">
+<div><h2>Que trouve-t-on sur la carte&nbsp;?</h2><p>Chaque point correspond à un établissement ou à un dispositif. Sa couleur indique la structure la plus spécialisée qu'il abrite ; le détail apparaît en cliquant dessus.</p></div>
+<div id="carte-legende" class="carte-legende"></div>
+</div></section>
+
+<section class="band"><div class="wrap split top">
+<div><h2>D'où viennent ces données&nbsp;?</h2>
+<p>La carte rassemble les données publiques les plus récentes, en licence ouverte :</p>
+<ul class="clean">
+<li><strong>USP, EMSP, LISP, ERRSPP, hôpitaux de jour et HAD</strong> : déclarations des établissements de santé à la Statistique annuelle des établissements (SAE 2025) de la <a href="https://data.drees.solidarites-sante.gouv.fr/explore/dataset/707_bases-administratives-sae/information/">DREES</a> ;</li>
+<li><strong>adresses, téléphones et coordonnées géographiques</strong> : fichier national des établissements sanitaires et sociaux (<a href="https://www.data.gouv.fr/datasets/finess-extraction-du-fichier-des-etablissements/">FINESS</a>, extraction du 4 mai 2026) ;</li>
+<li><strong>DAC</strong> : <a href="https://www.sante.fr/fin-de-vie/soins-palliatifs-et-daccompagnement-en-fin-de-vie">Santé.fr</a>, Service public d'information en santé.</li>
+</ul>
+<p class="note">Données mises à jour le <span id="carte-maj">21 décembre 2026</span>. Une structure peut avoir ouvert, fermé ou déménagé depuis : contactez l'établissement avant de vous déplacer. L'adresse affichée est celle de l'établissement de rattachement, pas toujours celle du service.</p></div>
+<div class="card"><h3>Une erreur, un oubli&nbsp;?</h3><p>Vous travaillez dans une structure qui n'apparaît pas, ou dont les informations sont inexactes ? Signalez-le-nous : nous corrigerons la carte.</p><a class="btn main" href="contact.html">Nous écrire</a></div>
+</div></section>
+</main>
+<script src="lib/leaflet/leaflet.js"></script>
+<script src="carte.js?v=1"></script>
+<footer class="band"><div class="wrap">
+<div><img src="images/logo.webp" width="64" height="64" alt="Logo TELESME" loading="lazy"><h4>TELESME</h4><p>Association de promotion et de développement des soins palliatifs en Moselle-Est.<br><em>Les soins palliatifs au cœur de la vie.</em></p></div>
+<div><h4>Nous trouver</h4><p>Hôpital de Freyming-Merlebach<br>2, rue de France<br>57800 Freyming-Merlebach</p></div>
+<div><h4>Nous écrire</h4><p><a href="mailto:contact@telesme.fr">contact@telesme.fr</a><br><a href="mailto:prendresoin@telesme.fr">prendresoin@telesme.fr</a></p><p><a href="https://24412674.sibforms.com/serve/MUIFAHqwB5RxgLnWzDkvjuGe_HPrRR16NWJtdpfXcv8PlPQrAlj0v7HtRS4DcMbU1oaIs6L3uoToajsEPk6FP-8gqvN2NW72l30glDcTyLNNh2mruyHuKA8zdUWun-pI4b9YBdX2ol7u3Jj1wR8R6QZ_2e0kmBrifa_On56OKBUJWA-baIMvAnrtG04qEKjaLmDq3eAwwzfhCaBlBA==">La newsletter de TELESME</a></p></div>
+<div><h4>Suivez-nous</h4><p><a href="https://www.youtube.com/channel/UCmNjUZ9MDdOqMtSrIS0aoPw">YouTube</a><br><a href="https://www.facebook.com/association.telesme">Facebook</a><br><a href="https://www.linkedin.com/company/association-telesme/">LinkedIn</a></p></div>
+<div class="legal"><span>© 2026 Association TELESME</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="soutenez-nous.html">Faire un don</a></div>
+</div></footer>
+<script data-goatcounter="https://telesme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
