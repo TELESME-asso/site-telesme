@@ -209,6 +209,7 @@ footer img{width:64px;height:64px;margin-bottom:10px;border-radius:50%}
 .carte-fiche div{margin-top:4px}
 .carte-fiche a{color:#9A4410}
 .carte-mini{color:#6b7280;font-size:12px}
+.carte-maj-lien{margin-top:8px!important;padding-top:6px;border-top:1px solid #eadfcf;font-size:13px}
 .carte-om{display:flex;flex-wrap:wrap;gap:4px;max-width:260px}
 .carte-om button{font:600 12px Manrope,system-ui,sans-serif;background:#fff;color:#16213D;border:1px solid #c9ced8;border-radius:999px;padding:3px 9px;cursor:pointer}
 .carte-om button:hover{background:#FCE7CF}

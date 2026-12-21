@@ -78,8 +78,19 @@
       + (s.t ? '<div><a href="tel:' + s.t.replace(/\s/g, "") + '">' + esc(s.t) + "</a> <span class=\"carte-mini\">(standard)</span></div>" : "")
       + '<div class="carte-liens"><a href="https://www.google.com/maps/dir/?api=1&destination=' + dest + '" target="_blank" rel="noopener">Itinéraire</a>'
       + (s.u ? ' · <a href="' + esc(s.u) + '" target="_blank" rel="noopener">Fiche Santé.fr</a>' : "")
-      + "</div></div>";
+      + "</div>"
+      + '<div class="carte-maj-lien"><a href="' + mailMaj(s) + '">Mettre à jour cette fiche</a></div>'
+      + "</div>";
     return h;
+  }
+
+  function mailMaj(s) {
+    var sujet = "Carte des structures – mise à jour : " + s.n + " (" + s.id + ")";
+    var corps = "Bonjour,\n\nJe souhaite mettre à jour la fiche suivante sur la carte de telesme.fr :\n"
+      + s.n + " – " + [s.a, s.cp, s.v].filter(Boolean).join(" ") + " (réf. " + s.id + ")\n\n"
+      + "Informations à corriger ou à ajouter (nom du service, adresse, téléphone direct, site internet, types de structures…) :\n\n\n"
+      + "Mes coordonnées et ma fonction dans la structure :\n\n\nMerci.";
+    return "mailto:contact@telesme.fr?subject=" + encodeURIComponent(sujet) + "&body=" + encodeURIComponent(corps);
   }
 
   function dessiner() {
