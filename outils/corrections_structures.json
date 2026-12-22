@@ -1,0 +1,4 @@
+{
+  "_note": "Corrections signalées par les structures. Appliquées par carte_structures.py après les données SAE/FINESS. Clé = n° FINESS géographique. Champs : n (nom), a (adresse), cp, v (ville), t (téléphone), usp/lisp/hdj (nombre de lits/places), emsp/errspp/had (true/false). 'source' = qui l'a signalé et quand.",
+  "270000417": {"lisp": 3, "t": "02 32 27 75 55", "n": "CSMR l'Hostréa (UGECAM Normandie)", "source": "Mail de Vicky Matheron, directrice, 22/12/2026 : 3 LISP depuis mars 2026"}
+}

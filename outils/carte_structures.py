@@ -4,6 +4,9 @@ import pandas as pd, json, re, sys, csv
 from pyproj import Transformer
 
 SAE, FINESS, DAC, OUT = sys.argv[1:5]
+import os
+CORR = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "corrections_structures.json"), encoding="utf-8"))
+CORR = {k: v for k, v in CORR.items() if not k.startswith("_")}
 
 TR = {c: Transformer.from_crs(f"EPSG:{c}", "EPSG:4326", always_xy=True) for c in ["2154","5490","2975","2972","4471"]}
 VOIES = {"R":"rue","RTE":"route","AV":"avenue","BD":"boulevard","PL":"place","CHE":"chemin","ALL":"allée","IMP":"impasse",
@@ -45,6 +48,7 @@ for fi,r in pal.iterrows():
     if r.PALIA_A47=="1": d["hdj"]=num(r.PALIA_A48) or True
     if d: info[fi]=d
 for fi in had.index: info.setdefault(fi,{})["had"]=True
+for fi in CORR: info.setdefault(fi,{})
 
 fin={}
 with open(FINESS, encoding="utf-8") as f:
@@ -67,7 +71,12 @@ for fi,d in info.items():
     nom=titre(s[4] or s[3])
     rec={"id":fi,"n":nom,"a":voie,"cp":cp,"v":titre(ville),"d":s[14].title(),"t":tel(s[16]),
          "lat":round(lat,5),"lon":round(lon,5)}
-    rec.update(d); out.append(rec)
+    rec.update(d)
+    for k,v in CORR.get(fi,{}).items():
+        if k=="source": continue
+        if v is False: rec.pop(k,None)
+        else: rec[k]=v
+    out.append(rec)
 
 # DAC (sante.fr)
 with open(DAC, encoding="utf-8-sig") as f:

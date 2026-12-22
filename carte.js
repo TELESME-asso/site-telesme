@@ -220,7 +220,7 @@
     { timeout: 10000, maximumAge: 600000 });
   });
 
-  fetch("data/structures-palliatives.json?v=20261221")
+  fetch("data/structures-palliatives.json?v=20261222")
     .then(function (r) { return r.json(); })
     .then(function (j) {
       S = j.s;
