@@ -185,7 +185,15 @@
         return;
       }
     }
-    // 2. nom d'établissement
+    // 2. commune présente dans la carte (évite les homonymes : Noyers 27, 45, 52, 89…)
+    var parVille = S.filter(function (s) { return s._m && (norm(s.v) === nq || norm(s.cp + " " + s.v) === nq || norm(s.v + " " + s.cp) === nq || s.cp === nq); });
+    if (parVille.length) {
+      var c0 = parVille[0];
+      poserCentre([c0.lat, c0.lon], [c0.cp, c0.v].join(" "), parVille.length > 1 ? 11 : 12);
+      if (parVille.length === 1 && c0._m) c0._m.openPopup();
+      return;
+    }
+    // 3. nom d'établissement
     var parNom = S.filter(function (s) { return s._m && norm(s.n + " " + s.v).indexOf(nq) > -1; });
     // 3. commune ou adresse (Base adresse nationale)
     fetch("https://api-adresse.data.gouv.fr/search/?limit=1&q=" + encodeURIComponent(q))
@@ -229,8 +237,13 @@
         $("carte-maj").textContent = d.toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
       }
       filtres(); dessiner();
-      var q = new URLSearchParams(location.search).get("q");
-      if (q) { $("carte-q").value = q; chercher(q); }
+      var P = new URLSearchParams(location.search), q = P.get("q"), id = P.get("id");
+      var cible = id && S.filter(function (s) { return s.id === id; })[0];
+      if (cible) {
+        if (!cible._m) { TYPES.forEach(function (t) { actifs[t.k] = true; }); filtres(); dessiner(); }
+        poserCentre([cible.lat, cible.lon], cible.n, 13);
+        if (cible._m) cible._m.openPopup();
+      } else if (q) { $("carte-q").value = q; chercher(q); }
     })
     .catch(function () { $("carte-compte").textContent = "Impossible de charger les structures. Rechargez la page."; });
 })();
