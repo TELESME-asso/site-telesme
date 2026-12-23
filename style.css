@@ -220,3 +220,59 @@ footer img{width:64px;height:64px;margin-bottom:10px;border-radius:50%}
 .leaflet-container{font-family:Manrope,system-ui,sans-serif}
 @media(max-width:860px){.carte-zone{grid-template-columns:1fr}#carte{height:62vh;min-height:360px}.carte-liste{height:auto;max-height:65vh;min-height:0}}
 .docs.web a::before{content:"WEB";background:#0b5d63}
+/* Volets : la page montre les rubriques, chacun ouvre celle dont il a besoin */
+details.pli{scroll-margin-top:90px;background:var(--paper)}
+.alt details.pli{background:var(--bg)}
+.pli>summary{align-items:center;font-size:inherit;padding:18px 22px}
+.pli>summary h2,.pli>summary h3{font-size:clamp(21px,2.4vw,25px);margin:0;line-height:1.2}
+.pli>summary small{display:block;font:500 14.5px/1.45 Manrope,sans-serif;color:var(--soft);margin-top:4px}
+details.pli>div{padding:4px 22px 22px}
+.pli .card{padding:20px}
+.pli .card h3{font-size:20px}
+summary:focus-visible{outline:2px solid var(--or);outline-offset:2px;border-radius:14px}
+.card[id],h2[id],h3[id],details[id]{scroll-margin-top:110px}
+.card.trouve{outline:3px solid var(--or);outline-offset:2px}
+/* Recherche */
+.loupe{display:none}
+html.menu-js .loupe{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;min-width:44px;padding:0 12px;flex:none;border:1px solid var(--line);border-radius:10px;background:transparent;color:var(--ink);font:600 15px Manrope,sans-serif;cursor:pointer}
+.loupe svg{width:20px;height:20px;flex:none}
+.loupe:hover{border-color:var(--or)}
+.loupe:focus-visible{outline:2px solid var(--or);outline-offset:2px}
+@media (max-width:760px){.loupe{margin-left:auto}.loupe span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}header .wrap{gap:10px}}
+.rech{border:0;padding:0;width:min(680px,calc(100vw - 24px));max-width:none;max-height:min(84dvh,760px);margin:max(12px,6dvh) auto auto;border-radius:18px;background:var(--bg);color:var(--ink);box-shadow:0 24px 60px rgba(0,0,0,.35);overflow:hidden}
+.rech[open]{display:flex;flex-direction:column}
+.rech::backdrop{background:rgba(14,21,39,.6)}
+.rech-barre{display:flex;gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+.rech-barre input{flex:1;font:inherit;font-size:18px;padding:11px 18px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.rech-barre input:focus{outline:2px solid var(--or);outline-offset:1px}
+.rech-barre input::-webkit-search-cancel-button{display:none}
+.rech-x{width:46px;height:46px;flex:none;border:0;background:none;color:var(--ink);font-size:30px;line-height:1;cursor:pointer}
+.rech-res{overflow-y:auto;padding:14px 18px 20px}
+.rech-res .chips{margin-top:6px}
+.rech-t{font-weight:700;font-size:14.5px;color:var(--soft);margin:2px 0}
+.rech-res ol{list-style:none;margin:0 0 12px;padding:0}
+.rech-res li{border-bottom:1px solid var(--line);padding:4px 0}
+.rech-res li>a:first-child{display:block;padding:8px 6px;border-radius:10px;color:var(--ink);text-decoration:none}
+.rech-res li>a:first-child:hover,.rech-res li>a:first-child:focus-visible{background:var(--tint)}
+.rech-res li strong{display:block;font-size:17px;line-height:1.35}
+.rech-res li span{display:block;font-size:14.5px;line-height:1.45;color:var(--soft)}
+.rech-res li .rech-ou{color:var(--br);font-weight:700;font-size:13px}
+.rech-tel{display:inline-block;margin:0 6px 8px;padding:6px 14px;border:1.5px solid var(--br);border-radius:999px;font-weight:700;text-decoration:none}
+.rech-aide{background:var(--tint);border-radius:12px;padding:12px 14px}
+.rech-carte{margin:0}
+/* Accueil : que cherchez-vous ? */
+.portes{padding-block:clamp(24px,3vw,40px)}
+.portes h2{font-size:clamp(25px,3vw,34px)}
+.champ{display:flex;align-items:center;gap:12px;width:100%;max-width:640px;padding:14px 20px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);color:var(--soft);font:500 16.5px Manrope,sans-serif;text-align:left;cursor:text}
+.champ[hidden]{display:none}
+.champ:hover,.champ:focus-visible{border-color:var(--or);outline:0}
+.champ svg{width:20px;height:20px;flex:none;color:var(--or)}
+.porte{display:block;text-decoration:none;color:var(--ink);background:var(--bg);padding:18px 22px}
+.porte:hover,.porte:focus-visible{border-color:var(--or)}
+.porte strong{display:block;font:500 22px/1.2 Newsreader,serif;margin-bottom:4px}
+.porte span{color:var(--soft);font-size:15px}
+.plus{text-align:center;margin:26px 0 0}
+.plus button{background:transparent;cursor:pointer;font-family:inherit}
+a.chip{text-decoration:none}
+a.chip:hover{border-color:var(--or)}
+#actions,#convivialite,#presse,#soutenir{scroll-margin-top:60px}

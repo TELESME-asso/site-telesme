@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <!--seo-->
 <link rel="canonical" href="https://www.telesme.fr/aidants.html">
 <meta property="og:type" content="website">
@@ -29,91 +29,94 @@
 <body>
 <header><div class="wrap">
 <a class="brand" href="./"><img src="images/logo.webp" width="38" height="38" alt="">TELESME</a>
+<button class="loupe" type="button" data-recherche aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Rechercher</span></button>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><span aria-hidden="true"></span></button>
 <nav id="menu-principal" aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html">Professionnels</a><a href="structures.html">Trouver une structure</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
 </div></header>
 <script>(function(){var d=document.documentElement,b=document.querySelector('.menu-toggle'),n=document.getElementById('menu-principal');if(!b||!n)return;d.classList.add('menu-js');function f(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}b.addEventListener('click',function(){f(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){f(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a'))f(false)})})()</script>
 <main>
 <section class="band pagehead"><div class="wrap">
-<h1>Aidants et deuil : les soutiens partout en France</h1>
+<h1>Aidants et deuil&nbsp;: les soutiens partout en France</h1>
 <p class="lead">Demander de l'aide n'est pas abandonner son proche. C'est souvent ce qui permet de tenir. Voici les associations et services nationaux qui peuvent vous écouter, vous relayer et vous informer.</p>
-<div class="btns"><a class="btn ghost" href="#aidants">Être écouté</a><a class="btn ghost" href="#repit">Souffler</a><a class="btn ghost" href="#maladie">Par maladie</a><a class="btn ghost" href="#fin-de-vie">Fin de vie</a><a class="btn ghost" href="#deuil">Deuil</a><a class="btn ghost" href="#droits">Droits</a></div>
+<button type="button" class="champ" data-recherche hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Une maladie, un besoin, une association…</button>
 <p class="note" style="margin-top:20px">Urgence vitale : <a href="tel:15">15</a> ou <a href="tel:112">112</a>. Idées suicidaires, pour vous ou pour un proche : <a href="tel:3114">3114</a>, gratuit, 24 h/24.</p>
 </div></section>
-<section class="band alt" id="aidants" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Aidants : être écouté et soutenu</h2>
-<p style="max-width:48em;margin-bottom:28px">Des associations ouvertes à tous les aidants, quelle que soit la maladie du proche.</p>
+<section class="band alt" style="padding-top:clamp(24px,3vw,44px)"><div class="wrap">
+<details class="pli" id="aidants"><summary><div><h2>Aidants : être écouté et soutenu</h2><small>Lignes d'écoute, jeunes aidants, entraide · 6 contacts</small></div></summary><div>
+<p style="max-width:48em;margin-bottom:18px">Des associations ouvertes à tous les aidants, quelle que soit la maladie du proche.</p>
 <div class="grid3">
-<div class="card"><h3>Avec nos proches</h3><p>Des bénévoles à l'écoute des aidants. L'association organise aussi des échanges par téléphone.</p><p><strong><a href="tel:+33184729472">01 84 72 94 72</a></strong><br>Tous les jours, de 8 h à 22 h</p><a href="https://www.avecnosproches.com/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Association française des aidants</h3><p>Cafés des aidants et formations.</p><a href="https://www.aidants.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>La Compagnie des Aidants</h3><p>Réseau d'entraide entre aidants, formations gratuites en ligne et podcast.</p><a href="https://lacompagniedesaidants.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Collectif Je t'Aide</h3><p>Défend les droits des aidants et porte la Journée nationale des aidants.</p><a href="https://associationjetaide.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>JADE, Jeunes aidants ensemble</h3><p>Informe sur les enfants et adolescents aidants et leur propose des séjours de répit artistiques.</p><p><strong><a href="tel:+33767296739">07 67 29 67 39</a></strong></p><a href="https://jeunes-aidants.com/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>La pause Brindille</h3><p>Brind'écoute, la ligne des jeunes aidants de 13 à 25 ans.</p><p><strong><a href="tel:+33603422204">06 03 42 22 04</a></strong><br>Mardi 17 h-22 h, mercredi 14 h-18 h, vendredi 18 h 30-23 h 30</p><a href="https://lapausebrindille.org/nos-actions/brindecoute/" target="_blank" rel="noopener">Voir le site →</a></div>
-</div></div></section>
-<section class="band" id="repit" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Souffler : trouver du répit</h2>
-<p style="max-width:48em;margin-bottom:28px">Chaque territoire a ses solutions. Ces sites nationaux vous aident à trouver la plus proche.</p>
+<div class="card" id="f-avec-nos-proches"><h3>Avec nos proches</h3><p>Des bénévoles à l'écoute des aidants. L'association organise aussi des échanges par téléphone.</p><p><strong><a href="tel:+33184729472">01 84 72 94 72</a></strong><br>Tous les jours, de 8 h à 22 h</p><a href="https://www.avecnosproches.com/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-association-francaise-des-aidants"><h3>Association française des aidants</h3><p>Cafés des aidants et formations.</p><a href="https://www.aidants.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-la-compagnie-des-aidants"><h3>La Compagnie des Aidants</h3><p>Réseau d'entraide entre aidants, formations gratuites en ligne et podcast.</p><a href="https://lacompagniedesaidants.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-collectif-je-t-aide"><h3>Collectif Je t'Aide</h3><p>Défend les droits des aidants et porte la Journée nationale des aidants.</p><a href="https://associationjetaide.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-jade-jeunes-aidants-ensemble"><h3>JADE, Jeunes aidants ensemble</h3><p>Informe sur les enfants et adolescents aidants et leur propose des séjours de répit artistiques.</p><p><strong><a href="tel:+33767296739">07 67 29 67 39</a></strong></p><a href="https://jeunes-aidants.com/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-la-pause-brindille"><h3>La pause Brindille</h3><p>Brind'écoute, la ligne des jeunes aidants de 13 à 25 ans.</p><p><strong><a href="tel:+33603422204">06 03 42 22 04</a></strong><br>Mardi 17 h-22 h, mercredi 14 h-18 h, vendredi 18 h 30-23 h 30</p><a href="https://lapausebrindille.org/nos-actions/brindecoute/" target="_blank" rel="noopener">Voir le site →</a></div>
+</div>
+</div></details>
+<details class="pli" id="repit"><summary><div><h2>Souffler : trouver du répit</h2><small>Relais à domicile, maisons et plateformes de répit · 5 contacts</small></div></summary><div>
+<p style="max-width:48em;margin-bottom:18px">Chaque territoire a ses solutions. Ces sites nationaux vous aident à trouver la plus proche.</p>
 <div class="grid3">
-<div class="card"><h3>Plateformes de répit</h3><p>Le site national des plateformes d'accompagnement et de répit : écoute, conseils et relais près de chez vous.</p><a href="https://www.soutenirlesaidants.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Ma Boussole Aidants</h3><p>Recherche gratuite des aides et des services selon votre situation et votre lieu de vie.</p><a href="https://maboussoleaidants.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Annuaires officiels</h3><p>Liste des plateformes de répit par département, sur le portail public pour les personnes âgées.</p><a href="https://www.pour-les-personnes-agees.gouv.fr/departements/pfr" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Baluchon France</h3><p>Un professionnel vous remplace à domicile, jour et nuit, jusqu'à six jours de suite.</p><a href="https://baluchonfrance.com/service-de-baluchonnage/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Fondation France Répit</h3><p>Des maisons de répit pour l'aidant et son proche, en cours de déploiement en France.</p><p><strong><a href="tel:+33474722089">04 74 72 20 89</a></strong></p><a href="https://www.france-repit.fr/maisons/" target="_blank" rel="noopener">Voir le site →</a></div>
-</div></div></section>
-<section class="band alt" id="maladie" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Selon la maladie ou le handicap</h2>
-<p style="max-width:48em;margin-bottom:28px">Des lignes tenues par des associations qui connaissent la situation que vous vivez.</p>
+<div class="card" id="f-plateformes-de-repit"><h3>Plateformes de répit</h3><p>Le site national des plateformes d'accompagnement et de répit : écoute, conseils et relais près de chez vous.</p><a href="https://www.soutenirlesaidants.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-ma-boussole-aidants"><h3>Ma Boussole Aidants</h3><p>Recherche gratuite des aides et des services selon votre situation et votre lieu de vie.</p><a href="https://maboussoleaidants.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-annuaires-officiels"><h3>Annuaires officiels</h3><p>Liste des plateformes de répit par département, sur le portail public pour les personnes âgées.</p><a href="https://www.pour-les-personnes-agees.gouv.fr/departements/pfr" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-baluchon-france"><h3>Baluchon France</h3><p>Un professionnel vous remplace à domicile, jour et nuit, jusqu'à six jours de suite.</p><a href="https://baluchonfrance.com/service-de-baluchonnage/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-fondation-france-repit"><h3>Fondation France Répit</h3><p>Des maisons de répit pour l'aidant et son proche, en cours de déploiement en France.</p><p><strong><a href="tel:+33474722089">04 74 72 20 89</a></strong></p><a href="https://www.france-repit.fr/maisons/" target="_blank" rel="noopener">Voir le site →</a></div>
+</div>
+</div></details>
+<details class="pli" id="maladie"><summary><div><h2>Selon la maladie ou le handicap</h2><small>Cancer, Alzheimer, Parkinson, SLA, handicap, troubles psychiques… · 11 contacts</small></div></summary><div>
+<p style="max-width:48em;margin-bottom:18px">Des lignes tenues par des associations qui connaissent la situation que vous vivez.</p>
 <div class="grid3">
-<div class="card"><h3>Ligue contre le cancer</h3><p>Écoute par des psychologues, pour les malades et leurs proches.</p><p><strong><a href="tel:+33800940939">0 800 940 939</a></strong><br>Taper 1. Du lundi au vendredi, de 9 h à 19 h. Gratuit</p><a href="https://www.ligue-cancer.net/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Allo Alzheimer</h3><p>Écoute des aidants de personnes touchées par la maladie d'Alzheimer.</p><p><strong><a href="tel:+33970818806">0 970 818 806</a></strong><br>Tous les jours, de 20 h à 22 h</p><a href="https://www.allo-alzheimer.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>France Alzheimer</h3><p>Soutien et formation des familles, avec des associations locales.</p><a href="https://www.francealzheimer.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>France Parkinson</h3><p>Écoute des malades et de leurs proches.</p><p><strong><a href="tel:+33143434315">01 43 43 43 15</a></strong><br>Du lundi au vendredi, de 9 h 30 à 12 h 30</p><a href="https://www.franceparkinson.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>ARSLA, maladie de Charcot (SLA)</h3><p>Écoute des malades, des aidants, des proches et des enfants.</p><p><strong><a href="tel:+33158305857">01 58 30 58 57</a></strong><br>Mardi et jeudi, de 10 h à 13 h</p><a href="https://www.arsla.org/les-services-de-larsla/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>AFM-Téléthon</h3><p>Accueil des familles touchées par une maladie neuromusculaire.</p><p><strong><a href="tel:+33800353637">0 800 35 36 37</a></strong><br>24 h/24. Gratuit</p><a href="https://www.afm-telethon.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>AFSEP, sclérose en plaques</h3><p>Écoute psychologique des malades et des proches.</p><p><strong><a href="tel:+33805691379">0 805 691 379</a></strong><br>Tous les jours, horaires variables. Gratuit</p><a href="https://afsep.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Huntington France</h3><p>Écoute psychologique des malades et des proches.</p><p><strong><a href="tel:+33630875111">06 30 87 51 11</a></strong><br>Sur rendez-vous</p><a href="https://huntington.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Maladies Rares Info Services</h3><p>Écoute, information et orientation des malades et des aidants.</p><p><strong><a href="tel:+33800404043">0 800 40 40 43</a></strong><br>Du lundi au vendredi. Gratuit</p><a href="https://www.maladiesraresinfo.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Unafam, troubles psychiques</h3><p>Écoute-famille, pour l'entourage d'une personne qui vit avec un trouble psychique.</p><p><strong><a href="tel:+33142630303">01 42 63 03 03</a></strong><br>En semaine</p><a href="https://www.unafam.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Communautés 360, handicap</h3><p>Aide aux personnes handicapées et à leurs aidants pour trouver une solution près de chez eux.</p><p><strong><a href="tel:+33800360360">0 800 360 360</a></strong><br>Heures de bureau. Gratuit</p><a href="https://handicap.gouv.fr/360" target="_blank" rel="noopener">Voir le site →</a></div>
-</div></div></section>
-<section class="band" id="fin-de-vie" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Soins palliatifs et fin de vie</h2>
-<p style="max-width:48em;margin-bottom:28px">S'informer, parler, être accompagné par des bénévoles.</p>
+<div class="card" id="f-ligue-contre-le-cancer"><h3>Ligue contre le cancer</h3><p>Écoute par des psychologues, pour les malades et leurs proches.</p><p><strong><a href="tel:+33800940939">0 800 940 939</a></strong><br>Taper 1. Du lundi au vendredi, de 9 h à 19 h. Gratuit</p><a href="https://www.ligue-cancer.net/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-allo-alzheimer"><h3>Allo Alzheimer</h3><p>Écoute des aidants de personnes touchées par la maladie d'Alzheimer.</p><p><strong><a href="tel:+33970818806">0 970 818 806</a></strong><br>Tous les jours, de 20 h à 22 h</p><a href="https://www.allo-alzheimer.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-france-alzheimer"><h3>France Alzheimer</h3><p>Soutien et formation des familles, avec des associations locales.</p><a href="https://www.francealzheimer.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-france-parkinson"><h3>France Parkinson</h3><p>Écoute des malades et de leurs proches.</p><p><strong><a href="tel:+33143434315">01 43 43 43 15</a></strong><br>Du lundi au vendredi, de 9 h 30 à 12 h 30</p><a href="https://www.franceparkinson.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-arsla-maladie-de-charcot-sla"><h3>ARSLA, maladie de Charcot (SLA)</h3><p>Écoute des malades, des aidants, des proches et des enfants.</p><p><strong><a href="tel:+33158305857">01 58 30 58 57</a></strong><br>Mardi et jeudi, de 10 h à 13 h</p><a href="https://www.arsla.org/les-services-de-larsla/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-afm-telethon"><h3>AFM-Téléthon</h3><p>Accueil des familles touchées par une maladie neuromusculaire.</p><p><strong><a href="tel:+33800353637">0 800 35 36 37</a></strong><br>24 h/24. Gratuit</p><a href="https://www.afm-telethon.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-afsep-sclerose-en-plaques"><h3>AFSEP, sclérose en plaques</h3><p>Écoute psychologique des malades et des proches.</p><p><strong><a href="tel:+33805691379">0 805 691 379</a></strong><br>Tous les jours, horaires variables. Gratuit</p><a href="https://afsep.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-huntington-france"><h3>Huntington France</h3><p>Écoute psychologique des malades et des proches.</p><p><strong><a href="tel:+33630875111">06 30 87 51 11</a></strong><br>Sur rendez-vous</p><a href="https://huntington.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-maladies-rares-info-services"><h3>Maladies Rares Info Services</h3><p>Écoute, information et orientation des malades et des aidants.</p><p><strong><a href="tel:+33800404043">0 800 40 40 43</a></strong><br>Du lundi au vendredi. Gratuit</p><a href="https://www.maladiesraresinfo.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-unafam-troubles-psychiques"><h3>Unafam, troubles psychiques</h3><p>Écoute-famille, pour l'entourage d'une personne qui vit avec un trouble psychique.</p><p><strong><a href="tel:+33142630303">01 42 63 03 03</a></strong><br>En semaine</p><a href="https://www.unafam.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-communautes-360-handicap"><h3>Communautés 360, handicap</h3><p>Aide aux personnes handicapées et à leurs aidants pour trouver une solution près de chez eux.</p><p><strong><a href="tel:+33800360360">0 800 360 360</a></strong><br>Heures de bureau. Gratuit</p><a href="https://handicap.gouv.fr/360" target="_blank" rel="noopener">Voir le site →</a></div>
+</div>
+</div></details>
+<details class="pli" id="fin-de-vie"><summary><div><h2>Soins palliatifs et fin de vie</h2><small>S'informer, trouver une écoute ou des bénévoles · 7 contacts</small></div></summary><div>
+<p style="max-width:48em;margin-bottom:18px">S'informer, parler, être accompagné par des bénévoles.</p>
 <div class="grid3">
-<div class="card"><h3>Malade ? Aidant ? J'écoute</h3><p>Pour les malades, les aidants et les personnes en deuil. Ligne de Jalmalv, d'Alliance et d'ASP 16.</p><p><strong><a href="tel:+33805650056">0 805 650 056</a></strong><br>Du lundi au vendredi, 10 h-12 h 30 et 14 h-19 h. Gratuit</p><a href="https://www.jalmalv-federation.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Centre national des soins palliatifs et de la fin de vie</h3><p>Information officielle sur les droits, les soins palliatifs et les démarches.</p><p><strong><a href="tel:+33153723304">01 53 72 33 04</a></strong></p><a href="https://www.parlons-fin-de-vie.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>SFAP</h3><p>Société savante qui réunit soignants et bénévoles des soins palliatifs.</p><a href="https://www.sfap.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Fédération Jalmalv</h3><p>Associations de bénévoles d'accompagnement partout en France.</p><p><strong><a href="tel:+33145496376">01 45 49 63 76</a></strong></p><a href="https://www.jalmalv-federation.fr/annuaire/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Être-là</h3><p>Mouvement d'associations de bénévoles auprès des malades, des proches et des personnes en deuil.</p><a href="https://etre-la.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Petits Frères des Pauvres</h3><p>Solitud'écoute, la ligne contre l'isolement.</p><p><strong><a href="tel:+33800474788">0 800 474 788</a></strong><br>Tous les jours, de 15 h à 20 h. Gratuit</p><a href="https://www.petitsfreresdespauvres.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Soins palliatifs de l'enfant (2SPP)</h3><p>Coordonnées des équipes ressources régionales de soins palliatifs pédiatriques.</p><a href="https://www.2spp.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-</div></div></section>
-<section class="band alt" id="deuil" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Vivre un deuil</h2>
-<p style="max-width:48em;margin-bottom:28px">Chaque deuil a son rythme. Il n'existe ni calendrier ni étapes obligatoires. Si la peine vous isole ou vous empêche de vivre au quotidien, parlez-en aussi à votre médecin.</p>
+<div class="card" id="f-malade-aidant-j-ecoute"><h3>Malade ? Aidant ? J'écoute</h3><p>Pour les malades, les aidants et les personnes en deuil. Ligne de Jalmalv, d'Alliance et d'ASP 16.</p><p><strong><a href="tel:+33805650056">0 805 650 056</a></strong><br>Du lundi au vendredi, 10 h-12 h 30 et 14 h-19 h. Gratuit</p><a href="https://www.jalmalv-federation.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-centre-national-des-soins-palliatifs-et-de-la-fi"><h3>Centre national des soins palliatifs et de la fin de vie</h3><p>Information officielle sur les droits, les soins palliatifs et les démarches.</p><p><strong><a href="tel:+33153723304">01 53 72 33 04</a></strong></p><a href="https://www.parlons-fin-de-vie.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-sfap"><h3>SFAP</h3><p>Société savante qui réunit soignants et bénévoles des soins palliatifs.</p><a href="https://www.sfap.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-federation-jalmalv"><h3>Fédération Jalmalv</h3><p>Associations de bénévoles d'accompagnement partout en France.</p><p><strong><a href="tel:+33145496376">01 45 49 63 76</a></strong></p><a href="https://www.jalmalv-federation.fr/annuaire/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-etre-la"><h3>Être-là</h3><p>Mouvement d'associations de bénévoles auprès des malades, des proches et des personnes en deuil.</p><a href="https://etre-la.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-petits-freres-des-pauvres"><h3>Petits Frères des Pauvres</h3><p>Solitud'écoute, la ligne contre l'isolement.</p><p><strong><a href="tel:+33800474788">0 800 474 788</a></strong><br>Tous les jours, de 15 h à 20 h. Gratuit</p><a href="https://www.petitsfreresdespauvres.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-soins-palliatifs-de-l-enfant-2spp"><h3>Soins palliatifs de l'enfant (2SPP)</h3><p>Coordonnées des équipes ressources régionales de soins palliatifs pédiatriques.</p><a href="https://www.2spp.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+</div>
+</div></details>
+<details class="pli" id="deuil"><summary><div><h2>Vivre un deuil</h2><small>Écoute, groupes de parole, deuil d'un enfant · 9 contacts</small></div></summary><div>
+<p style="max-width:48em;margin-bottom:18px">Chaque deuil a son rythme. Il n'existe ni calendrier ni étapes obligatoires. Si la peine vous isole ou vous empêche de vivre au quotidien, parlez-en aussi à votre médecin.</p>
 <div class="grid3">
-<div class="card"><h3>Empreintes</h3><p>Écoute et entretiens. Son répertoire national recense les soutiens dans chaque région.</p><p><strong><a href="tel:+33142380808">01 42 38 08 08</a></strong><br>En semaine. Gratuit</p><a href="https://www.empreintes-asso.com/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Dialogue & Solidarité</h3><p>Entretiens et groupes de parole gratuits après la mort du conjoint ou de la personne aidée.</p><p><strong><a href="tel:+33800494627">0 800 494 627</a></strong><br>Gratuit</p><a href="https://www.dialogueetsolidarite.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Vivre son deuil</h3><p>Fédération d'associations régionales. Laissez un message, on vous rappelle.</p><p><strong><a href="tel:+33615142831">06 15 14 28 31</a></strong></p><a href="https://www.vivre-son-deuil.com/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Groupes de deuil en visio</h3><p>Six rencontres en ligne, proposées par Jalmalv et Vivre son deuil aux personnes isolées ou éloignées.</p><p><strong><a href="tel:+33610175305">06 10 17 53 05</a></strong></p><a href="https://www.jalmalv-federation.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Favec</h3><p>Soutien et droits des veuves, des veufs et des orphelins.</p><p><strong><a href="tel:+33142851830">01 42 85 18 30</a></strong></p><a href="https://favec.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Naître et vivre</h3><p>Pour les parents qui ont perdu un tout-petit, dès la grossesse.</p><p><strong><a href="tel:+33147230508">01 47 23 05 08</a></strong><br>24 h/24</p><a href="https://naitre-et-vivre.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Spama</h3><p>Fin de vie d'un tout-petit et deuil autour de la naissance.</p><p><strong><a href="tel:+33787853781">07 87 85 37 81</a></strong><br>Du lundi au vendredi, de 9 h à 12 h</p><a href="https://www.association-spama.com/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Phare Enfants-Parents</h3><p>Pour les parents endeuillés par le suicide d'un enfant.</p><p><strong><a href="tel:+33143460062">01 43 46 00 62</a></strong><br>Du lundi au vendredi, de 10 h à 17 h</p><a href="https://www.phare.org/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>La vie, la mort, on en parle</h3><p>Des ressources pour parler de la mort avec les enfants et les adolescents.</p><a href="https://lavielamortonenparle.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-</div></div></section>
-<section class="band" id="droits" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Droits, congés et formation</h2>
-<p style="max-width:48em;margin-bottom:28px">Les bons interlocuteurs pour vos démarches.</p>
+<div class="card" id="f-empreintes"><h3>Empreintes</h3><p>Écoute et entretiens. Son répertoire national recense les soutiens dans chaque région.</p><p><strong><a href="tel:+33142380808">01 42 38 08 08</a></strong><br>En semaine. Gratuit</p><a href="https://www.empreintes-asso.com/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-dialogue-solidarite"><h3>Dialogue & Solidarité</h3><p>Entretiens et groupes de parole gratuits après la mort du conjoint ou de la personne aidée.</p><p><strong><a href="tel:+33800494627">0 800 494 627</a></strong><br>Gratuit</p><a href="https://www.dialogueetsolidarite.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-vivre-son-deuil"><h3>Vivre son deuil</h3><p>Fédération d'associations régionales. Laissez un message, on vous rappelle.</p><p><strong><a href="tel:+33615142831">06 15 14 28 31</a></strong></p><a href="https://www.vivre-son-deuil.com/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-groupes-de-deuil-en-visio"><h3>Groupes de deuil en visio</h3><p>Six rencontres en ligne, proposées par Jalmalv et Vivre son deuil aux personnes isolées ou éloignées.</p><p><strong><a href="tel:+33610175305">06 10 17 53 05</a></strong></p><a href="https://www.jalmalv-federation.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-favec"><h3>Favec</h3><p>Soutien et droits des veuves, des veufs et des orphelins.</p><p><strong><a href="tel:+33142851830">01 42 85 18 30</a></strong></p><a href="https://favec.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-naitre-et-vivre"><h3>Naître et vivre</h3><p>Pour les parents qui ont perdu un tout-petit, dès la grossesse.</p><p><strong><a href="tel:+33147230508">01 47 23 05 08</a></strong><br>24 h/24</p><a href="https://naitre-et-vivre.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-spama"><h3>Spama</h3><p>Fin de vie d'un tout-petit et deuil autour de la naissance.</p><p><strong><a href="tel:+33787853781">07 87 85 37 81</a></strong><br>Du lundi au vendredi, de 9 h à 12 h</p><a href="https://www.association-spama.com/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-phare-enfants-parents"><h3>Phare Enfants-Parents</h3><p>Pour les parents endeuillés par le suicide d'un enfant.</p><p><strong><a href="tel:+33143460062">01 43 46 00 62</a></strong><br>Du lundi au vendredi, de 10 h à 17 h</p><a href="https://www.phare.org/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-la-vie-la-mort-on-en-parle"><h3>La vie, la mort, on en parle</h3><p>Des ressources pour parler de la mort avec les enfants et les adolescents.</p><a href="https://lavielamortonenparle.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+</div>
+</div></details>
+<details class="pli" id="droits"><summary><div><h2>Droits, congés et formation</h2><small>Congés, questions juridiques, formation · 4 contacts</small></div></summary><div>
+<p style="max-width:48em;margin-bottom:18px">Les bons interlocuteurs pour vos démarches.</p>
 <div class="grid3">
-<div class="card"><h3>Congé de solidarité familiale</h3><p>Pour s'absenter du travail auprès d'un proche en fin de vie.</p><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1767" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Congé de proche aidant</h3><p>Pour aider une personne âgée, handicapée ou en perte d'autonomie.</p><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16920" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Santé Info Droits</h3><p>Des juristes et des avocats répondent aux questions de droit liées à la santé.</p><p><strong><a href="tel:+33153624030">01 53 62 40 30</a></strong><br>Lundi, mercredi, vendredi 14 h-18 h ; mardi, jeudi 14 h-20 h</p><a href="https://www.france-assos-sante.org/sante-info-droits/" target="_blank" rel="noopener">Voir le site →</a></div>
-<div class="card"><h3>Derniers secours</h3><p>Formation gratuite de 4 à 6 heures, ouverte à tous, pour accompagner un proche en fin de vie.</p><a href="https://derniers-secours.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
-</div></div></section>
+<div class="card" id="f-conge-de-solidarite-familiale"><h3>Congé de solidarité familiale</h3><p>Pour s'absenter du travail auprès d'un proche en fin de vie.</p><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F1767" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-conge-de-proche-aidant"><h3>Congé de proche aidant</h3><p>Pour aider une personne âgée, handicapée ou en perte d'autonomie.</p><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F16920" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-sante-info-droits"><h3>Santé Info Droits</h3><p>Des juristes et des avocats répondent aux questions de droit liées à la santé.</p><p><strong><a href="tel:+33153624030">01 53 62 40 30</a></strong><br>Lundi, mercredi, vendredi 14 h-18 h ; mardi, jeudi 14 h-20 h</p><a href="https://www.france-assos-sante.org/sante-info-droits/" target="_blank" rel="noopener">Voir le site →</a></div>
+<div class="card" id="f-derniers-secours"><h3>Derniers secours</h3><p>Formation gratuite de 4 à 6 heures, ouverte à tous, pour accompagner un proche en fin de vie.</p><a href="https://derniers-secours.fr/" target="_blank" rel="noopener">Voir le site →</a></div>
+</div>
+</div></details>
+</div></section>
 <section class="band warm tight"><div class="wrap split">
-<div><h2>Une structure manque ?</h2><p>Cette liste n'est pas exhaustive. Pour signaler une association nationale ou une erreur, écrivez à <a href="mailto:contact@telesme.fr">contact@telesme.fr</a>.</p><p class="note">Liste établie le 23 décembre 2026 à partir des sites des associations et de sources publiques (Santé.fr, Centre national des soins palliatifs et de la fin de vie). Les horaires peuvent changer.</p></div>
+<div><h2 id="t-une-structure-manque">Une structure manque ?</h2><p>Cette liste n'est pas exhaustive. Pour signaler une association nationale ou une erreur, écrivez à <a href="mailto:contact@telesme.fr">contact@telesme.fr</a>.</p><p class="note">Liste établie le 23 décembre 2026 à partir des sites des associations et de sources publiques (Santé.fr, Centre national des soins palliatifs et de la fin de vie). Les horaires peuvent changer.</p></div>
 <div class="btns"><a class="btn main" href="structures.html">Trouver une structure de soins palliatifs</a></div>
 </div></section>
 </main>
@@ -125,5 +128,6 @@
 <div class="legal"><span>© 2026 Association TELESME</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="soutenez-nous.html">Faire un don</a></div>
 </div></footer>
 <script data-goatcounter="https://telesme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js?v=1" defer></script>
 </body>
 </html>

@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="lib/leaflet/leaflet.css">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <!--seo-->
 <link rel="canonical" href="https://www.telesme.fr/structures.html">
 <meta property="og:type" content="website">
@@ -30,6 +30,7 @@
 <body>
 <header><div class="wrap">
 <a class="brand" href="./"><img src="images/logo.webp" width="38" height="38" alt="">TELESME</a>
+<button class="loupe" type="button" data-recherche aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Rechercher</span></button>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><span aria-hidden="true"></span></button>
 <nav id="menu-principal" aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html">Professionnels</a><a href="structures.html" aria-current=page>Trouver une structure</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
 </div></header>
@@ -60,12 +61,12 @@
 </div></section>
 
 <section class="band alt"><div class="wrap split top">
-<div><h2>Que trouve-t-on sur la carte&nbsp;?</h2><p>Chaque point correspond à un établissement ou à un dispositif. Sa couleur indique la structure la plus spécialisée qu'il abrite ; le détail apparaît en cliquant dessus.</p></div>
+<div><h2 id="t-que-trouve-t-on-sur-la-carte">Que trouve-t-on sur la carte&nbsp;?</h2><p>Chaque point correspond à un établissement ou à un dispositif. Sa couleur indique la structure la plus spécialisée qu'il abrite ; le détail apparaît en cliquant dessus.</p></div>
 <div id="carte-legende" class="carte-legende"></div>
 </div></section>
 
 <section class="band"><div class="wrap split top">
-<div><h2>D'où viennent ces données&nbsp;?</h2>
+<div><h2 id="t-d-ou-viennent-ces-donnees">D'où viennent ces données&nbsp;?</h2>
 <p>La carte rassemble les données publiques les plus récentes, en licence ouverte :</p>
 <ul class="clean">
 <li><strong>USP, EMSP, LISP, ERRSPP, hôpitaux de jour et HAD</strong> : déclarations des établissements de santé à la Statistique annuelle des établissements (SAE 2025) de la <a href="https://data.drees.solidarites-sante.gouv.fr/explore/dataset/707_bases-administratives-sae/information/">DREES</a> ;</li>
@@ -73,7 +74,7 @@
 <li><strong>DAC</strong> : <a href="https://www.sante.fr/fin-de-vie/soins-palliatifs-et-daccompagnement-en-fin-de-vie">Santé.fr</a>, Service public d'information en santé.</li>
 </ul>
 <p class="note">Données mises à jour le <span id="carte-maj">21 décembre 2026</span>. Une structure peut avoir ouvert, fermé ou déménagé depuis : contactez l'établissement avant de vous déplacer. L'adresse affichée est celle de l'établissement de rattachement, pas toujours celle du service.</p></div>
-<div class="card"><h3>Vous travaillez dans l'une de ces structures&nbsp;?</h3><p>Aidez-nous à garder la carte à jour : nom exact du service, adresse, <strong>téléphone direct</strong>, site internet, structure manquante, fermée ou déménagée… Écrivez-nous, nous mettons la fiche à jour.</p><p class="note">Astuce : cliquez sur un point de la carte, puis sur « Mettre à jour cette fiche » : le message est prérempli avec la référence de la structure.</p><a class="btn main" href="mailto:contact@telesme.fr?subject=Carte%20des%20structures%20%E2%80%93%20mise%20%C3%A0%20jour">Écrire à contact@telesme.fr</a></div>
+<div class="card" id="f-vous-travaillez-dans-l-une-de-ces-structures"><h3>Vous travaillez dans l'une de ces structures&nbsp;?</h3><p>Aidez-nous à garder la carte à jour : nom exact du service, adresse, <strong>téléphone direct</strong>, site internet, structure manquante, fermée ou déménagée… Écrivez-nous, nous mettons la fiche à jour.</p><p class="note">Astuce : cliquez sur un point de la carte, puis sur « Mettre à jour cette fiche » : le message est prérempli avec la référence de la structure.</p><a class="btn main" href="mailto:contact@telesme.fr?subject=Carte%20des%20structures%20%E2%80%93%20mise%20%C3%A0%20jour">Écrire à contact@telesme.fr</a></div>
 </div></section>
 </main>
 <script src="lib/leaflet/leaflet.js"></script>
@@ -86,5 +87,6 @@
 <div class="legal"><span>© 2026 Association TELESME</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="soutenez-nous.html">Faire un don</a></div>
 </div></footer>
 <script data-goatcounter="https://telesme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js?v=1" defer></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <!--seo-->
 <link rel="canonical" href="https://www.telesme.fr/">
 <meta property="og:type" content="website">
@@ -29,6 +29,7 @@
 <body>
 <header><div class="wrap">
 <a class="brand" href="./"><img src="images/logo.webp" width="38" height="38" alt="">TELESME</a>
+<button class="loupe" type="button" data-recherche aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Rechercher</span></button>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><span aria-hidden="true"></span></button>
 <nav id="menu-principal" aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html">Professionnels</a><a href="structures.html">Trouver une structure</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
 </div></header>
@@ -50,16 +51,25 @@
 <div class="sunphoto"><img src="images/accueil-rires-partages.webp" width="1040" height="1040" alt="Trois générations partagent un moment de rires autour d’une table ensoleillée"></div>
 </div></section>
 
+<section class="band alt portes" aria-labelledby="portes-t"><div class="wrap">
+<h2 id="portes-t">Que cherchez-vous ?</h2>
+<button type="button" class="champ" data-recherche hidden><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>Deuil, répit, douleur, directives…</button>
+<div class="grid3" style="margin-top:18px;gap:14px">
+<a class="card porte" href="soins-palliatifs.html"><strong>Je suis malade</strong><span>Comprendre les soins palliatifs et mes droits</span></a>
+<a class="card porte" href="aidants.html"><strong>J'accompagne un proche</strong><span>Écoute, répit, congés, deuil</span></a>
+<a class="card porte" href="professionnels.html"><strong>Je suis soignant</strong><span>Avis à distance, outils, formations</span></a>
+</div></div></section>
+
 <section class="band dark" id="rendez-vous"><div class="wrap split top">
 <div>
-<h2>Prochain rendez-vous</h2>
+<h2 id="t-prochain-rendez-vous">Prochain rendez-vous</h2>
 <p class="quote" style="border-color:var(--am);color:#fff">Gilbert Bécaud chantait le désarroi de celui qui reste. Aujourd'hui, face à une demande de mort, c'est aux soignants que la question se pose, dans un cadre légal nouveau.</p>
 <p>Le Pr Éric Fiat, philosophe, nous invite à penser ce moment où une parole de détresse rencontre la loi.</p>
 <p><a href="prendre-soin.html">Découvrir le cycle « Prendre soin » →</a></p>
 </div>
 <article class="event">
 <div class="kick">Prochain webinaire · Cycle « Prendre soin » #2</div>
-<h3>« Et maintenant,<br>que vais-je faire ? »</h3>
+<h3 id="t-et-maintenant-que-vais-je-faire">« Et maintenant,<br>que vais-je faire ? »</h3>
 <div class="sub">Réflexions sur la demande de mort à l'heure de la nouvelle loi</div>
 <div class="date"><b>22</b><div><span>Vendredi</span><strong>janvier 2027</strong><span>12h30 – 13h45 · en ligne</span></div></div>
 <p>Avec le <strong style="color:#fff">Pr Éric Fiat</strong>, philosophe. Gratuit, ouvert à tous, sur inscription. Le lien de connexion vous est envoyé par e-mail.</p>
@@ -68,23 +78,23 @@
 </div></section>
 
 <section class="band alt" id="deux-echelles"><div class="wrap">
-<h2>Informer partout en France, agir en Moselle</h2>
+<h2 id="t-informer-partout-en-france-agir-en-moselle">Informer partout en France, agir en Moselle</h2>
 <div class="grid2" style="margin-top:24px">
-<div class="card"><h3>Partout en France</h3><ul class="clean"><li><a href="prendre-soin.html">Les webinaires « Prendre soin »</a></li><li><a href="structures.html">La carte des structures de soins palliatifs</a></li><li><a href="aidants.html">L'annuaire aidants et deuil</a></li><li><a href="ressources.html">Les ressources et les vidéos</a></li></ul></div>
-<div class="card"><h3>Sur le terrain, en Moselle</h3><ul class="clean"><li><a href="association.html#actions">Des soirées pour les soignants</a></li><li><a href="association.html#actions">Des conférences et des ciné-débats</a></li><li><a href="association.html#convivialite">Des actions de solidarité</a></li><li>Une aide ponctuelle aux patients et à leurs proches</li></ul></div>
+<div class="card" id="f-partout-en-france"><h3>Partout en France</h3><ul class="clean"><li><a href="prendre-soin.html">Les webinaires « Prendre soin »</a></li><li><a href="structures.html">La carte des structures de soins palliatifs</a></li><li><a href="aidants.html">L'annuaire aidants et deuil</a></li><li><a href="ressources.html">Les ressources et les vidéos</a></li></ul></div>
+<div class="card" id="f-sur-le-terrain-en-moselle"><h3>Sur le terrain, en Moselle</h3><ul class="clean"><li><a href="association.html#actions">Des soirées pour les soignants</a></li><li><a href="association.html#actions">Des conférences et des ciné-débats</a></li><li><a href="association.html#convivialite">Des actions de solidarité</a></li><li>Une aide ponctuelle aux patients et à leurs proches</li></ul></div>
 </div></div></section>
 
 <section class="band"><div class="wrap">
-<h2>Merci d'avoir été au rendez-vous</h2>
+<h2 id="t-merci-d-avoir-ete-au-rendez-vous">Merci d'avoir été au rendez-vous</h2>
 <div class="grid2">
 <article class="card"><img class="photo" src="images/2026-soiree-15-pas-un-plan.jpg" alt="Soirée « Le 15 n'est pas un plan » à Freyming-Merlebach" style="margin-bottom:18px" loading="lazy">
 <div class="when">Jeudi 26 novembre 2026 · Soirée médicale</div>
-<h3>« Le 15 n'est pas un plan : prévoir la fin de vie à domicile »</h3>
+<h3 id="t-le-15-n-est-pas-un-plan-prevoir-la-fin-de-vie-a-">« Le 15 n'est pas un plan : prévoir la fin de vie à domicile »</h3>
 <p>Merci à tous les médecins et infirmiers libéraux venus à l'hôpital de Freyming-Merlebach. Vos questions et vos retours de terrain ont fait toute la richesse de cette soirée. La soirée a été animée par le Dr BEIKBAGHBAN.</p>
 <a href="association.html#actions">L'article et les photos de la soirée →</a></article>
 <article class="card"><img class="photo" src="images/2026-webinaire-gomas.jpg" alt="Le Dr Jean-Marie Gomas lors du webinaire « Prendre soin » du 13 novembre 2026" style="margin-bottom:18px" loading="lazy">
 <div class="when">Vendredi 13 novembre 2026 · Webinaire « Prendre soin » #1</div>
-<h3>Dr Jean-Marie Gomas</h3>
+<h3 id="t-dr-jean-marie-gomas">Dr Jean-Marie Gomas</h3>
 <p>Vous avez été très nombreux à suivre le premier webinaire du cycle. Le Dr Gomas, membre fondateur de la SFAP, a eu la gentillesse de partager les documents qui accompagnaient son intervention.</p>
 <a href="https://www.youtube.com/watch?v=8SY4OS9bm84" target="_blank" rel="noopener" style="display:block;margin-bottom:8px">▶ Voir la rediffusion du webinaire →</a>
 <a href="ressources.html">Télécharger les documents du webinaire →</a></article>
@@ -93,30 +103,30 @@
 <section class="band alt"><div class="wrap split">
 <img class="photo" src="images/soignante-patiente.jpg" alt="Une soignante accompagne une patiente qui marche">
 <div>
-<h2>Rendre les soins palliatifs accessibles au plus grand nombre</h2>
+<h2 id="t-rendre-les-soins-palliatifs-accessibles-au-plus-">Rendre les soins palliatifs accessibles au plus grand nombre</h2>
 <p>Parce que chacun a droit à une fin de vie digne, accompagnée par des professionnels formés, nous informons le grand public de ses droits et formons les soignants à l'accompagnement des patients en soins palliatifs.</p>
 <p>Les soins palliatifs sont des soins actifs : ils soulagent la douleur et les autres symptômes, prennent en compte la personne dans toutes ses dimensions et accompagnent aussi les proches. Ils ne signifient pas qu'il n'y a plus rien à faire.</p>
 <div class="btns"><a class="btn main" href="soins-palliatifs.html">Comprendre les soins palliatifs</a><a class="btn ghost" href="structures.html">Trouver une structure près de chez vous</a></div>
 </div></div></section>
 
 <section class="band warm"><div class="wrap split">
-<div><h2>Trouver une structure de soins palliatifs</h2><p>Unités et équipes mobiles de soins palliatifs, lits identifiés, hospitalisation à domicile, équipes pédiatriques, dispositifs d'appui à la coordination : plus de 1 300 structures sur une carte de France, à rechercher par ville ou par code postal.</p></div>
+<div><h2 id="t-trouver-une-structure-de-soins-palliatifs">Trouver une structure de soins palliatifs</h2><p>Unités et équipes mobiles de soins palliatifs, lits identifiés, hospitalisation à domicile, équipes pédiatriques, dispositifs d'appui à la coordination : plus de 1 300 structures sur une carte de France, à rechercher par ville ou par code postal.</p></div>
 <form class="carte-recherche" action="structures.html" method="get" role="search" style="margin:0"><label for="accueil-q" class="sr">Ville ou code postal</label><input id="accueil-q" name="q" type="search" placeholder="Ville ou code postal" autocomplete="off"><button class="btn main" type="submit">Voir la carte</button></form>
 </div></section>
 
 <section class="band"><div class="wrap">
-<h2>Les missions de TELESME</h2>
+<h2 id="t-les-missions-de-telesme">Les missions de TELESME</h2>
 <div class="grid4">
-<div class="card"><div class="num">1</div><h3>Former</h3><p>Sensibiliser et former les professionnels de santé aux soins palliatifs.</p></div>
-<div class="card"><div class="num">2</div><h3>Informer</h3><p>Faire connaître au grand public ses droits et les nouveautés médicales et législatives.</p></div>
-<div class="card"><div class="num">3</div><h3>Financer</h3><p>Soutenir des projets d'intérêt général dans le domaine des soins palliatifs.</p></div>
-<div class="card"><div class="num">4</div><h3>Soutenir</h3><p>Aider ponctuellement des patients en soins palliatifs et leurs proches.</p></div>
+<div class="card"><div class="num">1</div><h3 id="t-former">Former</h3><p>Sensibiliser et former les professionnels de santé aux soins palliatifs.</p></div>
+<div class="card"><div class="num">2</div><h3 id="t-informer">Informer</h3><p>Faire connaître au grand public ses droits et les nouveautés médicales et législatives.</p></div>
+<div class="card"><div class="num">3</div><h3 id="t-financer">Financer</h3><p>Soutenir des projets d'intérêt général dans le domaine des soins palliatifs.</p></div>
+<div class="card"><div class="num">4</div><h3 id="t-soutenir">Soutenir</h3><p>Aider ponctuellement des patients en soins palliatifs et leurs proches.</p></div>
 </div></div></section>
 
-<section class="band alt"><div class="wrap"><div class="galhead"><h2 style="margin:0">Actualités des soins palliatifs</h2><a href="actualites.html">Toutes les actualités →</a></div><div class="grid3" id="actus" data-limit="3" style="margin-top:18px"><!--pre--><article class="card actu"><div class="when"><span class="tag" style="background:#C2560F">Actualité régionale</span> 18 décembre 2026</div><h3>Reims : une conférence sur la fin de vie le 12 janvier 2027</h3><p>« La fin de vie : un autre regard » : mardi 12 janvier 2027 à 18 h 30, à la Maison du Chemin Vert, 11 place du 11 Novembre à Reims. Un prêtre, un cancérologue, un médecin de soins palliatifs et un philosophe répondront d&#x27;abord aux questions de jeunes adultes, puis à celles du public. L&#x27;entrée est gratuite, sur réservation.</p><a href="https://www.soinspalliatifs-grandest.fr/12-janvier-2027-une-conference-pour-ouvrir-le-dialogue-sur-la-fin-de-vie" rel="noopener">Source : CARGESP, cellule régionale de soins palliatifs du Grand Est →</a></article><article class="card actu"><div class="when"><span class="tag" style="background:#0b5d63">Recommandations</span> 16 décembre 2026</div><h3>Aide à mourir : la SFAP critique les recommandations de la HAS</h3><p>Invitée d&#x27;Europe 1, la présidente de la Société française d&#x27;accompagnement et de soins palliatifs (SFAP), Ségolène Perruchio, a commenté les recommandations publiées par la HAS le 19 novembre. Selon elle, ces recommandations prévoient qu&#x27;un soignant se tienne prêt à intervenir par injection même quand le patient s&#x27;administre lui-même la substance par voie orale. Elle craint donc qu&#x27;on glisse progressivement de l&#x27;auto-administration, prévue comme la règle, vers l&#x27;administration par un soignant, prévue comme l&#x27;exception. Les décrets d&#x27;application de la loi du 18 août 2026 sont attendus en janvier 2027, et elle estime que les premières demandes pourraient arriver dès le début de l&#x27;année.</p><a href="https://www.europe1.fr/societe/fin-de-vie-on-a-un-glissement-important-du-suicide-assiste-vers-leuthanasie-alerte-segolene-perruchio-1259351" rel="noopener">Source : Europe 1 →</a></article><article class="card actu"><div class="when"><span class="tag" style="background:#9A4410">Lois et décrets</span> 15 décembre 2026</div><h3>Soins palliatifs : le financement 2027 jugé peu lisible</h3><p>D&#x27;après une enquête du Figaro, le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027 ne détaille pas les crédits consacrés aux soins palliatifs, qui sont pour l&#x27;essentiel fondus dans l&#x27;Ondam. Seules les nouvelles maisons d&#x27;accompagnement ont un financement identifié (16 M€, partagés avec d&#x27;autres dispositifs). Pour mémoire, la stratégie décennale prévoit 1,1 Md€ supplémentaires d&#x27;ici 2034, avec l&#x27;objectif d&#x27;une unité de soins palliatifs dans chaque département. La SFAP estime que ce manque de détail ne permet pas de distinguer les mesures nouvelles de la hausse naturelle des dépenses.</p><a href="https://environnementsantepolitique.fr/2026/12/15/cinq-mois-apres-ladoption-de-la-loi-sur-laide-a-mourir-le-grand-flou-autour-des-soins-palliatifs/" rel="noopener">Source : Santé-Environnement-Politique, d&#x27;après Le Figaro →</a></article><!--/pre--></div></div></section>
-<script src="actus.js?v=2"></script>
+<section class="band alt"><div class="wrap"><div class="galhead"><h2 id="t-actualites-des-soins-palliatifs" style="margin:0">Actualités des soins palliatifs</h2><a href="actualites.html">Toutes les actualités →</a></div><div class="grid3" id="actus" data-limit="3" style="margin-top:18px"><!--pre--><article class="card actu"><div class="when"><span class="tag" style="background:#C2560F">Actualité régionale</span> 18 décembre 2026</div><h3 id="a-2026-12-18">Reims : une conférence sur la fin de vie le 12 janvier 2027</h3><p>« La fin de vie : un autre regard » : mardi 12 janvier 2027 à 18 h 30, à la Maison du Chemin Vert, 11 place du 11 Novembre à Reims. Un prêtre, un cancérologue, un médecin de soins palliatifs et un philosophe répondront d&#x27;abord aux questions de jeunes adultes, puis à celles du public. L&#x27;entrée est gratuite, sur réservation.</p><a href="https://www.soinspalliatifs-grandest.fr/12-janvier-2027-une-conference-pour-ouvrir-le-dialogue-sur-la-fin-de-vie" rel="noopener">Source : CARGESP, cellule régionale de soins palliatifs du Grand Est →</a></article><article class="card actu"><div class="when"><span class="tag" style="background:#0b5d63">Recommandations</span> 16 décembre 2026</div><h3 id="a-2026-12-16">Aide à mourir : la SFAP critique les recommandations de la HAS</h3><p>Invitée d&#x27;Europe 1, la présidente de la Société française d&#x27;accompagnement et de soins palliatifs (SFAP), Ségolène Perruchio, a commenté les recommandations publiées par la HAS le 19 novembre. Selon elle, ces recommandations prévoient qu&#x27;un soignant se tienne prêt à intervenir par injection même quand le patient s&#x27;administre lui-même la substance par voie orale. Elle craint donc qu&#x27;on glisse progressivement de l&#x27;auto-administration, prévue comme la règle, vers l&#x27;administration par un soignant, prévue comme l&#x27;exception. Les décrets d&#x27;application de la loi du 18 août 2026 sont attendus en janvier 2027, et elle estime que les premières demandes pourraient arriver dès le début de l&#x27;année.</p><a href="https://www.europe1.fr/societe/fin-de-vie-on-a-un-glissement-important-du-suicide-assiste-vers-leuthanasie-alerte-segolene-perruchio-1259351" rel="noopener">Source : Europe 1 →</a></article><article class="card actu"><div class="when"><span class="tag" style="background:#9A4410">Lois et décrets</span> 15 décembre 2026</div><h3 id="a-2026-12-15">Soins palliatifs : le financement 2027 jugé peu lisible</h3><p>D&#x27;après une enquête du Figaro, le projet de loi de financement de la Sécurité sociale (PLFSS) pour 2027 ne détaille pas les crédits consacrés aux soins palliatifs, qui sont pour l&#x27;essentiel fondus dans l&#x27;Ondam. Seules les nouvelles maisons d&#x27;accompagnement ont un financement identifié (16 M€, partagés avec d&#x27;autres dispositifs). Pour mémoire, la stratégie décennale prévoit 1,1 Md€ supplémentaires d&#x27;ici 2034, avec l&#x27;objectif d&#x27;une unité de soins palliatifs dans chaque département. La SFAP estime que ce manque de détail ne permet pas de distinguer les mesures nouvelles de la hausse naturelle des dépenses.</p><a href="https://environnementsantepolitique.fr/2026/12/15/cinq-mois-apres-ladoption-de-la-loi-sur-laide-a-mourir-le-grand-flou-autour-des-soins-palliatifs/" rel="noopener">Source : Santé-Environnement-Politique, d&#x27;après Le Figaro →</a></article><!--/pre--></div></div></section>
+<script src="actus.js?v=3"></script>
 <section class="band warm tight"><div class="wrap split">
-<div><h2>La newsletter de TELESME</h2><p>Soirées médicales, webinaires, formations et nouvelles ressources : recevez nos actualités environ une fois par mois. Désinscription en un clic.</p></div>
+<div><h2 id="t-la-newsletter-de-telesme">La newsletter de TELESME</h2><p>Soirées médicales, webinaires, formations et nouvelles ressources : recevez nos actualités environ une fois par mois. Désinscription en un clic.</p></div>
 <div class="btns" style="justify-content:flex-start"><a class="btn main" href="https://24412674.sibforms.com/serve/MUIFAHqwB5RxgLnWzDkvjuGe_HPrRR16NWJtdpfXcv8PlPQrAlj0v7HtRS4DcMbU1oaIs6L3uoToajsEPk6FP-8gqvN2NW72l30glDcTyLNNh2mruyHuKA8zdUWun-pI4b9YBdX2ol7u3Jj1wR8R6QZ_2e0kmBrifa_On56OKBUJWA-baIMvAnrtG04qEKjaLmDq3eAwwzfhCaBlBA==">Je m'inscris à la newsletter</a><a class="btn ghost" href="soutenez-nous.html">Soutenir TELESME</a></div>
 </div></section>
 </main>
@@ -128,5 +138,6 @@
 <div class="legal"><span>© 2026 Association TELESME</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="soutenez-nous.html">Faire un don</a></div>
 </div></footer>
 <script data-goatcounter="https://telesme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js?v=1" defer></script>
 </body>
 </html>

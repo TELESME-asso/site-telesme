@@ -6,14 +6,16 @@ SEO de telesme.fr
   (Open Graph / Twitter) et les données structurées (JSON-LD) ;
 - écrit en dur dans les pages les actualités tirées de actualites.json
   (accueil : 3 dernières ; page Actualités : toutes), pour que Google les lise ;
-- met à jour sitemap.xml (date de dernière modification).
+- met à jour sitemap.xml (date de dernière modification) ;
+- écrit recherche.json, l'index de la recherche du site (lu par site.js).
 
 À relancer après chaque modification d'une page ou de actualites.json :
     python3 outils/seo.py
 Les blocs générés sont entre <!--seo--> … <!--/seo--> et <!--pre--> … <!--/pre-->.
 """
-import html, json, re, subprocess
+import html, json, re, subprocess, unicodedata
 from datetime import date
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -79,7 +81,7 @@ def fdate(d):
 
 def carte(n):  # même rendu que actus.js
     return (f'<article class="card actu"><div class="when"><span class="tag" style="background:{T_COUL.get(n["theme"], "#16213D")}">'
-            f'{e(n["theme"])}</span> {fdate(n["date"])}</div><h3>{e(n["titre"])}</h3><p>{e(n["texte"])}</p>'
+            f'{e(n["theme"])}</span> {fdate(n["date"])}</div><h3 id="{n["ancre"]}">{e(n["titre"])}</h3><p>{e(n["texte"])}</p>'
             f'<a href="{e(n["url"])}" rel="noopener">Source : {e(n["source"])} →</a></article>')
 
 
@@ -116,8 +118,142 @@ def bloc(page, url, titre, desc, actus):
     return "<!--seo-->\n" + "\n".join(m) + "\n<!--/seo-->"
 
 
+def slug(t):
+    t = unicodedata.normalize("NFD", html.unescape(t).lower().replace("œ", "oe")).encode("ascii", "ignore").decode()
+    return re.sub(r"[^a-z0-9]+", "-", t).strip("-")[:48]
+
+
+def ancres(s):
+    """Donne une adresse (id) aux fiches des annuaires, pour que la recherche y mène directement."""
+    pris = set(re.findall(r'\bid="([^"]+)"', s))
+
+    def f(m):
+        i = "f-" + slug(m.group(2))
+        if i in pris:
+            return m.group(0)
+        pris.add(i)
+        return f'<div class="card" id="{i}">{m.group(1)}'
+    s = re.sub(r'<div class="card">(<h[34][^>]*>(.*?)</h[34]>)', f, s)
+
+    def g(m):  # titres et questions sans adresse
+        i = "t-" + slug(re.sub(r"<b>\d+</b>|<[^>]+>", " ", m.group(4)))
+        if i in pris or i == "t-":
+            return m.group(0)
+        pris.add(i)
+        return f'<{m.group(1)} id="{i}"{m.group(2)}>{m.group(3)}{m.group(4)}'
+    s = re.sub(r'(?<!<summary><div>)<(h[23])((?: style="[^"]*")?)>()([^\n]*?</h[23]>)', g, s)
+    s = re.sub(r'<(details)()>(\s*<summary>)([^\n]*?</summary>)', g, s)
+    # une fiche a déjà son adresse : pas de seconde sur son titre
+    return re.sub(r'(<div class="card" id="f-[^"]+"><h[34]) id="t-[^"]+"', r"\1", s)
+
+
+RUBRIQUES = {"index.html": "Accueil", "soins-palliatifs.html": "Les soins palliatifs", "professionnels.html": "Professionnels",
+             "structures.html": "Trouver une structure", "prendre-soin.html": "Prendre soin", "actualites.html": "Actualités",
+             "ressources.html": "Ressources", "association.html": "L'association", "contact.html": "Contact",
+             "aidants.html": "Aidants et deuil", "soutenez-nous.html": "Nous soutenir", "mentions-legales.html": "Mentions légales"}
+
+
+class Index(HTMLParser):
+    """Découpe une page en entrées : une par titre, une par document à télécharger."""
+    VIDES = {"img", "br", "input", "link", "meta", "hr", "source", "path", "circle"}
+
+    def __init__(self, page):
+        super().__init__(convert_charrefs=True)
+        self.page, self.pile, self.out, self.cur, self.doc, self.titre = page, [], [], None, None, None
+        self.dans = False
+
+    def handle_starttag(self, t, a):
+        a = dict(a)
+        c = (a.get("class") or "").split()
+        if t in self.VIDES:
+            self.handle_data(" ")
+            return
+        muet = t in ("script", "style", "button", "form", "svg") or "conte-texte" in c or a.get("id") == "actus" or "une" in c or "portes" in c
+        self.pile.append((t, a.get("id"), muet, "docs" in c))
+        if t == "main":
+            self.dans = True
+        if not self.dans or any(x[2] for x in self.pile):
+            return
+        volet = any(x[0] == "summary" for x in self.pile[:-1])
+        if t in ("h1", "h2", "h3", "h4", "summary"):
+            anc = next((x[1] for x in reversed(self.pile) if x[1]), None)
+            if volet and self.cur and not self.cur["t"].strip():
+                self.cur["h"] = t  # titre d'un volet : l'entrée est déjà ouverte par <summary>
+            else:
+                self.cur = {"t": "", "x": "", "u": self.page + ("#" + anc if anc and t != "h1" else ""), "h": t}
+                self.out.append(self.cur)
+            self.titre = t
+        elif t == "small" and volet:
+            self.titre = None
+        elif t == "a":
+            if any(x[3] for x in self.pile):
+                self.doc = {"t": "", "x": "Document" if a["href"].lower().endswith(".pdf") else "Site", "u": a["href"], "h": "doc"}
+                self.out.append(self.doc)
+            elif self.cur and a.get("href", "").startswith("tel:+") and "tel" not in self.cur and self.cur["h"] in ("h3", "h4"):
+                self.cur["tel"] = ["", a["href"][4:]]
+        self.handle_data(" ")
+
+    def handle_endtag(self, t):
+        if not any(x[0] == t for x in self.pile):
+            return
+        while self.pile and self.pile.pop()[0] != t:
+            pass
+        if t == self.titre:
+            self.titre = None
+        if t == "a":
+            self.doc = None
+        if t == "main":
+            self.dans = False
+
+    def handle_data(self, d):
+        if not self.dans or any(x[2] for x in self.pile):
+            return
+        if self.doc is not None:
+            self.doc["t"] += d
+        elif self.titre and self.cur:
+            self.cur["t"] += d
+        elif self.cur:
+            self.cur["x"] += d
+            if self.pile and self.pile[-1][0] == "a" and self.cur.get("tel") and not self.cur["tel"][0]:
+                self.cur["tel"][0] = d.strip()
+
+
+def recherche(pages, actus):
+    net = lambda s: re.sub(r"\s+", " ", s).replace(" ,", ",").replace(" .", ".").strip()
+    idx = []
+    for page in pages:
+        p = Index(page)
+        p.feed((ROOT / page).read_text("utf-8"))
+        for x in p.out:
+            t = re.sub(r"^\d+\s*(?=\D)", "", net(x["t"])) if x["h"] == "summary" else net(x["t"])
+            if not t or page == "404.html" or t.startswith("Lire la suite"):
+                continue
+            u = x["u"].replace("index.html", "./", 1) if page == "index.html" else x["u"]
+            txt = re.sub(r"(Voir|Lire|Ouvrir|Télécharger)[^.→]{0,45}→", "", x["x"])
+            if x.get("tel"):
+                txt = txt.replace(x["tel"][0], "", 1)
+            o = {"t": t, "x": net(txt)[:700], "u": u, "r": RUBRIQUES.get(page, "")}
+            if x["h"] == "h1" and page != "index.html":
+                o["p"] = 4
+            elif x["h"] == "h2":
+                o["p"] = 2
+            elif page in ("index.html", "mentions-legales.html"):
+                o["p"] = -2
+            if x.get("tel") and x["tel"][0]:
+                o["tel"] = x["tel"]
+            idx.append(o)
+    for n in actus:
+        idx.append({"t": n["titre"], "x": n["texte"][:700], "u": "actualites.html#" + n["ancre"], "r": "Actualité · " + fdate(n["date"])})
+    (ROOT / "recherche.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
+    print("✓ recherche.json :", len(idx), "entrées")
+
+
 def main():
     actus = sorted(json.loads((ROOT / "actualites.json").read_text("utf-8")), key=lambda n: n["date"], reverse=True)
+    vues = {}
+    for n in actus:  # même adresse que dans actus.js : a-date, puis a-date-2 le même jour
+        k = vues[n["date"]] = vues.get(n["date"], 0) + 1
+        n["ancre"] = "a-" + n["date"] + (f"-{k}" if k > 1 else "")
     pages = sorted(p.name for p in ROOT.glob("*.html"))
     for page in pages:
         f = ROOT / page
@@ -137,8 +273,10 @@ def main():
             lim = re.search(r'data-limit="(\d+)"', box.group(1))
             lst = actus[: int(lim.group(1))] if lim else actus
             s = s[: box.start()] + box.group(1) + "<!--pre-->" + "".join(map(carte, lst)) + "<!--/pre--></div>" + s[box.end():]
+        s = ancres(s)
         f.write_text(s, "utf-8")
         print("✓", page)
+    recherche(pages, actus)
 
     # sitemap : date de dernière modification de chaque page (git), sinon aujourd'hui
     def lastmod(p):

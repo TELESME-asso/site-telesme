@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=11">
+<link rel="stylesheet" href="style.css?v=12">
 <!--seo-->
 <link rel="canonical" href="https://www.telesme.fr/professionnels.html">
 <meta property="og:type" content="website">
@@ -29,6 +29,7 @@
 <body>
 <header><div class="wrap">
 <a class="brand" href="./"><img src="images/logo.webp" width="38" height="38" alt="">TELESME</a>
+<button class="loupe" type="button" data-recherche aria-haspopup="dialog"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><span>Rechercher</span></button>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" aria-label="Ouvrir le menu"><span aria-hidden="true"></span></button>
 <nav id="menu-principal" aria-label="Menu principal"><a href="soins-palliatifs.html">Les soins palliatifs</a><a href="professionnels.html" aria-current=page>Professionnels</a><a href="structures.html">Trouver une structure</a><a href="prendre-soin.html">Prendre soin</a><a href="actualites.html">Actualités</a><a href="ressources.html">Ressources</a><a href="association.html">L'association</a><a href="contact.html">Contact</a></nav>
 </div></header>
@@ -40,22 +41,19 @@
 <div class="btns"><a class="btn main" href="prendre-soin.html">Les webinaires « Prendre soin »</a><a class="btn ghost" href="ressources.html">Les ressources</a></div></div>
 <img class="photo" src="images/soiree-medicale.jpg" alt="Soirée médicale de TELESME">
 </div></section>
-<section class="band alt"><div class="wrap grid2">
-<div class="card"><div class="num">1</div><h3>Comprendre la démarche palliative</h3><p>Elle peut commencer tôt, dès qu'une maladie grave évolutive le nécessite : soulager les symptômes, préserver la qualité de vie, prendre en compte les besoins psychologiques et sociaux, accompagner les proches. Elle repose sur une approche globale et le travail en équipe.</p></div>
-<div class="card"><div class="num">2</div><h3>Se former</h3><p>Les soins palliatifs mobilisent des connaissances médicales, relationnelles, éthiques et humaines. Soirées médicales, formation « Fin de vie à domicile » pour les médecins généralistes, webinaires : TELESME favorise l'accès à la formation et la diffusion des bonnes pratiques.</p></div>
-<div class="card"><div class="num">3</div><h3>Des ressources fiables</h3><p>Textes de loi, recommandations de la HAS, supports de nos intervenants : retrouvez-les en libre accès sur notre <a href="ressources.html">page Ressources</a>. Pour la pratique : la <a href="ressources.html#professionnels">fiche Urgence Pallia</a> et les échelles d'évaluation, ainsi que <a href="#outils">neuf outils pratiques</a>.</p></div>
-<div class="card"><div class="num">4</div><h3>Échanger entre pairs</h3><p>L'accompagnement soulève des questions médicales, humaines et éthiques. Nos conférences et rencontres créent des occasions de prendre du recul et de partager les expériences.</p></div>
-</div></section>
-<section class="band" id="avis-a-distance" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Obtenir un avis palliatif à distance</h2>
+<section class="band alt" id="avis-a-distance" style="scroll-margin-top:90px"><div class="wrap">
+<h2 id="t-obtenir-un-avis-palliatif-a-distance">Obtenir un avis palliatif à distance</h2>
 <p style="max-width:48em">Des médecins de soins palliatifs conseillent les professionnels par téléexpertise ou par téléphone. L'organisation change d'une région à l'autre. En journée, l'équipe mobile de votre secteur reste le premier contact : <a href="structures.html">trouvez-la sur la carte</a>.</p>
-<div class="grid2" style="margin-top:28px">
-<div class="card"><h3>Par téléexpertise</h3><p>Pour une question qui peut attendre.</p><ul class="clean">
+<div style="margin-top:24px">
+<details class="pli" id="teleexpertise"><summary><div><h3>Par téléexpertise</h3><small>Pour une question qui peut attendre : Grand Est, Bretagne, Centre-Val de Loire</small></div></summary><div>
+<p>Pour une question qui peut attendre.</p><ul class="clean">
 <li><strong>Grand Est</strong> : <a href="https://www.soinspalliatifs-grandest.fr/outil-telepallia-un-avis-expert-en-soins-palliatifs-portee-de-clic-pour-les-professionnels-de-sante" target="_blank" rel="noopener">Télépallia</a>, pour les généralistes libéraux et les infirmiers de la région. Réponse attendue en 24 à 72 heures.</li>
 <li><strong>Bretagne, territoire de santé n° 3</strong> : <a href="https://www.telesante-bretagne.fr/soin/soins-palliatifs/" target="_blank" rel="noopener">établissement Le Divit</a> (Ploemeur), pour les médecins et les infirmiers.</li>
 <li><strong>Centre-Val de Loire, secteur de Chinon</strong> : <a href="https://app.omnidoc.fr/group/39d7ad21-a578-49bc-a620-e12ddd4d4ca9" target="_blank" rel="noopener">équipe mobile du CH de Chinon</a>, pour les médecins.</li>
-</ul><p class="note">Ces services passent par la plateforme Omnidoc. Télépallia est le seul dispositif couvrant toute une région que nous ayons repéré.</p></div>
-<div class="card"><h3>Par téléphone, le soir et le week-end</h3><p>Lignes réservées aux professionnels de santé.</p><ul class="clean">
+</ul><p class="note">Ces services passent par la plateforme Omnidoc. Télépallia est le seul dispositif couvrant toute une région que nous ayons repéré.</p>
+</div></details>
+<details class="pli" id="astreintes"><summary><div><h3>Par téléphone, le soir et le week-end</h3><small>Alsace, Lorraine, Champagne-Ardenne, Seine-et-Marne, Vaucluse…</small></div></summary><div>
+<p>Lignes réservées aux professionnels de santé.</p><ul class="clean">
 <li><strong>Alsace</strong> : <a href="tel:+33373560304">03 73 56 03 04</a>, nuits, week-ends et jours fériés. <a href="https://www.soinspalliatifs-grandest.fr/Alsace" target="_blank" rel="noopener">Détails</a></li>
 <li><strong>Lorraine</strong> : <a href="tel:+33376212150">03 76 21 21 50</a>, de 18 h 30 à 8 h 30, week-ends et jours fériés 24 h/24. <a href="https://www.soinspalliatifs-grandest.fr/lorraine" target="_blank" rel="noopener">Détails</a></li>
 <li><strong>Champagne-Ardenne</strong> : <a href="tel:+33326864208">03 26 86 42 08</a>, mêmes horaires qu'en Lorraine. <a href="https://www.soinspalliatifs-grandest.fr/Appui_territorial_Champagne_Ardenne" target="_blank" rel="noopener">Détails</a></li>
@@ -63,40 +61,53 @@
 <li><strong>Vaucluse</strong> : <a href="tel:+33432759420">04 32 75 94 20</a> (numéro publié en juillet 2025). <a href="https://cpts-cerebellum.fr/wp-content/uploads/Memo-84.pdf" target="_blank" rel="noopener">Source</a></li>
 <li><strong>Hauts-de-France</strong> : six appuis territoriaux pour les adultes et deux pour les enfants. <a href="https://www.hauts-de-france.ars.sante.fr/soins-palliatifs-une-prise-en-charge-dense-et-de-proximite" target="_blank" rel="noopener">Voir l'ARS</a></li>
 <li><strong>Nouvelle-Aquitaine</strong> : appuis territoriaux en cours de déploiement. <a href="https://www.capalliatif.org/" target="_blank" rel="noopener">Voir CAPalliatif</a></li>
-</ul></div></div>
-<h3 style="margin-top:36px">Votre région n'est pas dans la liste ?</h3>
+</ul>
+</div></details>
+<details class="pli" id="cellules"><summary><div><h3>Dans les autres régions</h3><small>La cellule régionale vous indique le dispositif de votre territoire</small></div></summary><div>
 <p style="max-width:48em">La cellule régionale de soins palliatifs vous indique le dispositif de votre territoire :</p>
 <ul class="docs web" style="margin-top:16px"><li><a href="https://carspara.fr/" target="_blank" rel="noopener">Auvergne-Rhône-Alpes : CARSP'ARA</a></li><li><a href="https://www.caresp-bretagne.fr/" target="_blank" rel="noopener">Bretagne : CARESP</a></li><li><a href="https://soinspalliatifs.esante-centre.fr/" target="_blank" rel="noopener">Centre-Val de Loire : CACORESP</a></li><li><a href="https://www.corspalliatif.com/fr/" target="_blank" rel="noopener">Corse : Corspalliatif</a></li><li><a href="https://www.soinspalliatifs-grandest.fr/" target="_blank" rel="noopener">Grand Est : CARGESP</a></li><li><a href="https://www.csphf.fr/" target="_blank" rel="noopener">Hauts-de-France : CSPHF</a></li><li><a href="https://www.corpalif.org/" target="_blank" rel="noopener">Île-de-France : Corpalif</a></li><li><a href="https://www.carsp-normandie.fr/contact/contact,6833,14541.html" target="_blank" rel="noopener">Normandie : CARSP Normandie</a></li><li><a href="https://www.capalliatif.org/" target="_blank" rel="noopener">Nouvelle-Aquitaine : CAPalliatif</a></li><li><a href="https://soins-palliatifs-occitanie.fr/" target="_blank" rel="noopener">Occitanie : CARESP Occitanie</a></li><li><a href="https://soinspalliatifspaca.com/" target="_blank" rel="noopener">Provence-Alpes-Côte d'Azur : Cel-APSP</a></li><li><a href="https://www.capalliatif.org/wp-content/uploads/2026/08/livret-carsp-2026.pdf" target="_blank" rel="noopener">Autres régions : livret national des 14 cellules (PDF)</a></li></ul>
+</div></details>
+</div>
 <p class="note" style="margin-top:16px">Recensement du 23 décembre 2026, non exhaustif. Vous connaissez un autre dispositif ? Écrivez à <a href="mailto:contact@telesme.fr">contact@telesme.fr</a>.</p>
 </div></section>
-<section class="band alt" id="outils" style="scroll-margin-top:90px"><div class="wrap">
-<h2>Des outils pour votre pratique</h2>
+<section class="band" id="outils" style="scroll-margin-top:90px"><div class="wrap">
+<h2 id="t-des-outils-pour-votre-pratique">Des outils pour votre pratique</h2>
 <p style="max-width:48em">Neuf outils gratuits à consulter, créés par des équipes et des associations de soins palliatifs ou de soignants.</p>
-<h3 style="margin-top:28px">En EHPAD</h3>
-<div class="grid2" style="margin-top:16px">
-<div class="card"><h4 style="margin-top:0">PalliaKit EHPAD</h4><p><strong>Équipes d'EHPAD</strong><br>Document interactif : démarche anticipée, alimentation et hydratation, douleur. Réalisé par la coordination de soins palliatifs des Hauts-de-France (CSPHF).</p><p><a href="https://view.genially.com/6864e8b3cbce1ea2bf84f1aa" target="_blank" rel="noopener">Ouvrir le PalliaKit →</a></p></div>
-<div class="card"><h4 style="margin-top:0">Kit d'anticipation de soins palliatifs</h4><p><strong>Médecins coordonnateurs, infirmiers, pharmaciens</strong><br>Six fiches pour préparer la dotation en médicaments, le matériel, les situations urgentes et la traçabilité. Conçu pour les EHPAD d'Île-de-France : à adapter à votre établissement.</p><p><a href="https://www.iledefrance.ars.sante.fr/kit-danticipation-de-soins-palliatifs" target="_blank" rel="noopener">Voir le kit de l'ARS →</a></p></div>
+<details class="pli" id="outils-ehpad"><summary><div><h3>En EHPAD</h3><small>PalliaKit EHPAD, Kit d'anticipation de soins palliatifs</small></div></summary><div>
+<div class="grid2">
+<div class="card" id="f-palliakit-ehpad"><h4 style="margin-top:0">PalliaKit EHPAD</h4><p><strong>Équipes d'EHPAD</strong><br>Document interactif : démarche anticipée, alimentation et hydratation, douleur. Réalisé par la coordination de soins palliatifs des Hauts-de-France (CSPHF).</p><p><a href="https://view.genially.com/6864e8b3cbce1ea2bf84f1aa" target="_blank" rel="noopener">Ouvrir le PalliaKit →</a></p></div>
+<div class="card" id="f-kit-d-anticipation-de-soins-palliatifs"><h4 style="margin-top:0">Kit d'anticipation de soins palliatifs</h4><p><strong>Médecins coordonnateurs, infirmiers, pharmaciens</strong><br>Six fiches pour préparer la dotation en médicaments, le matériel, les situations urgentes et la traçabilité. Conçu pour les EHPAD d'Île-de-France : à adapter à votre établissement.</p><p><a href="https://www.iledefrance.ars.sante.fr/kit-danticipation-de-soins-palliatifs" target="_blank" rel="noopener">Voir le kit de l'ARS →</a></p></div>
 </div>
-<h3 style="margin-top:36px">À domicile et en ville</h3>
-<div class="grid2" style="margin-top:16px">
-<div class="card"><h4 style="margin-top:0">Palliaclic</h4><p><strong>Médecins généralistes</strong><br>Aide à la prise en charge palliative de l'adulte en ambulatoire. Site d'une association indépendante des laboratoires.</p><p><a href="https://palliaclic.com/" target="_blank" rel="noopener">Ouvrir Palliaclic →</a></p></div>
-<div class="card"><h4 style="margin-top:0">Appl'IDEL</h4><p><strong>Infirmiers libéraux</strong><br>Application pour repérer, évaluer et soulager les symptômes d'inconfort en fin de vie. Contenu validé par le comité scientifique de la SFAP en 2017.</p><p><a href="https://apps.apple.com/fr/app/applidel-sp/id1277049046" target="_blank" rel="noopener">Voir l'application (App Store) →</a></p></div>
+</div></details>
+<details class="pli" id="outils-domicile"><summary><div><h3>À domicile et en ville</h3><small>Palliaclic, Appl'IDEL</small></div></summary><div>
+<div class="grid2">
+<div class="card" id="f-palliaclic"><h4 style="margin-top:0">Palliaclic</h4><p><strong>Médecins généralistes</strong><br>Aide à la prise en charge palliative de l'adulte en ambulatoire. Site d'une association indépendante des laboratoires.</p><p><a href="https://palliaclic.com/" target="_blank" rel="noopener">Ouvrir Palliaclic →</a></p></div>
+<div class="card" id="f-appl-idel"><h4 style="margin-top:0">Appl'IDEL</h4><p><strong>Infirmiers libéraux</strong><br>Application pour repérer, évaluer et soulager les symptômes d'inconfort en fin de vie. Contenu validé par le comité scientifique de la SFAP en 2017.</p><p><a href="https://apps.apple.com/fr/app/applidel-sp/id1277049046" target="_blank" rel="noopener">Voir l'application (App Store) →</a></p></div>
 </div>
-<h3 style="margin-top:36px">Repérer, soulager, décrire</h3>
-<div class="grid3" style="margin-top:16px">
-<div class="card"><h4 style="margin-top:0">SPICT-FR</h4><p><strong>Tous les soignants</strong><br>Repérer les personnes dont la santé se dégrade, évaluer leurs besoins palliatifs et planifier leurs soins.</p><p><a href="https://soins-palliatifs-occitanie.fr/outils/spict-fr/" target="_blank" rel="noopener">Voir l'outil →</a></p></div>
-<div class="card"><h4 style="margin-top:0">Memento soins palliatifs</h4><p><strong>Infirmiers et aides-soignants</strong><br>Un aide-mémoire écrit par le groupe infirmier et aide-soignant de PalliAquitaine, utile aussi pour échanger en équipe.</p><p><a href="https://palliaquitaine.org/memento-soins-palliatifs/" target="_blank" rel="noopener">Télécharger le memento →</a></p></div>
-<div class="card"><h4 style="margin-top:0">SEDAPALL</h4><p><strong>Médecins et équipes de soins palliatifs</strong><br>Outil de la SFAP pour décrire et analyser avec précision les pratiques sédatives en fin de vie.</p><p><a href="https://soins-palliatifs-occitanie.fr/outils/sedapall-v1-0/" target="_blank" rel="noopener">Voir l'outil →</a></p></div>
+</div></details>
+<details class="pli" id="outils-evaluation"><summary><div><h3>Repérer, soulager, décrire</h3><small>SPICT-FR, Memento soins palliatifs, SEDAPALL</small></div></summary><div>
+<div class="grid3">
+<div class="card" id="f-spict-fr"><h4 style="margin-top:0">SPICT-FR</h4><p><strong>Tous les soignants</strong><br>Repérer les personnes dont la santé se dégrade, évaluer leurs besoins palliatifs et planifier leurs soins.</p><p><a href="https://soins-palliatifs-occitanie.fr/outils/spict-fr/" target="_blank" rel="noopener">Voir l'outil →</a></p></div>
+<div class="card" id="f-memento-soins-palliatifs"><h4 style="margin-top:0">Memento soins palliatifs</h4><p><strong>Infirmiers et aides-soignants</strong><br>Un aide-mémoire écrit par le groupe infirmier et aide-soignant de PalliAquitaine, utile aussi pour échanger en équipe.</p><p><a href="https://palliaquitaine.org/memento-soins-palliatifs/" target="_blank" rel="noopener">Télécharger le memento →</a></p></div>
+<div class="card" id="f-sedapall"><h4 style="margin-top:0">SEDAPALL</h4><p><strong>Médecins et équipes de soins palliatifs</strong><br>Outil de la SFAP pour décrire et analyser avec précision les pratiques sédatives en fin de vie.</p><p><a href="https://soins-palliatifs-occitanie.fr/outils/sedapall-v1-0/" target="_blank" rel="noopener">Voir l'outil →</a></p></div>
 </div>
-<h3 style="margin-top:36px">Communiquer et se faire aider</h3>
-<div class="grid2" style="margin-top:16px">
-<div class="card"><h4 style="margin-top:0">Tralelho</h4><p><strong>Tous les soignants</strong><br>Phrases d'accueil et de soin traduites en de nombreuses langues, choisies sur une carte du monde. Pensé à l'origine pour les urgences.</p><p><a href="https://www.tralelho.fr/" target="_blank" rel="noopener">Ouvrir Tralelho →</a></p></div>
-<div class="card"><h4 style="margin-top:0">Thadéo</h4><p><strong>Pour vous, soignants</strong><br>Service d'écoute gratuit et confidentiel, tenu par des soignants : épuisement, isolement, désaccord, dilemme éthique.</p><p><strong><a href="tel:+33183819087">01 83 81 90 87</a></strong></p><p><a href="https://www.thadeo.fr/" target="_blank" rel="noopener">Voir le site →</a></p></div>
+</div></details>
+<details class="pli" id="outils-communiquer"><summary><div><h3>Communiquer et se faire aider</h3><small>Tralelho, Thadéo</small></div></summary><div>
+<div class="grid2">
+<div class="card" id="f-tralelho"><h4 style="margin-top:0">Tralelho</h4><p><strong>Tous les soignants</strong><br>Phrases d'accueil et de soin traduites en de nombreuses langues, choisies sur une carte du monde. Pensé à l'origine pour les urgences.</p><p><a href="https://www.tralelho.fr/" target="_blank" rel="noopener">Ouvrir Tralelho →</a></p></div>
+<div class="card" id="f-thadeo"><h4 style="margin-top:0">Thadéo</h4><p><strong>Pour vous, soignants</strong><br>Service d'écoute gratuit et confidentiel, tenu par des soignants : épuisement, isolement, désaccord, dilemme éthique.</p><p><strong><a href="tel:+33183819087">01 83 81 90 87</a></strong></p><p><a href="https://www.thadeo.fr/" target="_blank" rel="noopener">Voir le site →</a></p></div>
 </div>
+</div></details>
 <p class="note" style="margin-top:20px">Ces outils sont proposés par leurs auteurs, sous leur responsabilité. Ils ne remplacent ni les recommandations en vigueur, ni la prescription, ni la discussion collégiale. Liens vérifiés le 23 décembre 2026.</p>
 </div></section>
+<section class="band alt"><div class="wrap grid2">
+<div class="card"><div class="num">1</div><h3 id="t-comprendre-la-demarche-palliative">Comprendre la démarche palliative</h3><p>Elle peut commencer tôt, dès qu'une maladie grave évolutive le nécessite : soulager les symptômes, préserver la qualité de vie, prendre en compte les besoins psychologiques et sociaux, accompagner les proches. Elle repose sur une approche globale et le travail en équipe.</p></div>
+<div class="card"><div class="num">2</div><h3 id="t-se-former">Se former</h3><p>Les soins palliatifs mobilisent des connaissances médicales, relationnelles, éthiques et humaines. Soirées médicales, formation « Fin de vie à domicile » pour les médecins généralistes, webinaires : TELESME favorise l'accès à la formation et la diffusion des bonnes pratiques.</p></div>
+<div class="card"><div class="num">3</div><h3 id="t-des-ressources-fiables">Des ressources fiables</h3><p>Textes de loi, recommandations de la HAS, supports de nos intervenants : retrouvez-les en libre accès sur notre <a href="ressources.html">page Ressources</a>. Pour la pratique : la <a href="ressources.html#professionnels">fiche Urgence Pallia</a> et les échelles d'évaluation, ainsi que <a href="#outils">neuf outils pratiques</a>.</p></div>
+<div class="card"><div class="num">4</div><h3 id="t-echanger-entre-pairs">Échanger entre pairs</h3><p>L'accompagnement soulève des questions médicales, humaines et éthiques. Nos conférences et rencontres créent des occasions de prendre du recul et de partager les expériences.</p></div>
+</div></section>
 <section class="band dark tight"><div class="wrap split">
-<div><h2>Envie de participer ou d'intervenir ?</h2><p>Proposez un thème, une intervention ou un partenariat : nous serons heureux d'en parler avec vous.</p></div>
+<div><h2 id="t-envie-de-participer-ou-d-intervenir">Envie de participer ou d'intervenir ?</h2><p>Proposez un thème, une intervention ou un partenariat : nous serons heureux d'en parler avec vous.</p></div>
 <div class="btns"><a class="btn main" href="contact.html">Nous contacter</a><a class="btn ghost" href="https://24412674.sibforms.com/serve/MUIFAHqwB5RxgLnWzDkvjuGe_HPrRR16NWJtdpfXcv8PlPQrAlj0v7HtRS4DcMbU1oaIs6L3uoToajsEPk6FP-8gqvN2NW72l30glDcTyLNNh2mruyHuKA8zdUWun-pI4b9YBdX2ol7u3Jj1wR8R6QZ_2e0kmBrifa_On56OKBUJWA-baIMvAnrtG04qEKjaLmDq3eAwwzfhCaBlBA==">Recevoir la newsletter</a></div>
 </div></section>
 </main>
@@ -108,5 +119,6 @@
 <div class="legal"><span>© 2026 Association TELESME</span><a href="mentions-legales.html">Mentions légales</a><a href="mentions-legales.html#confidentialite">Politique de confidentialité</a><a href="soutenez-nous.html">Faire un don</a></div>
 </div></footer>
 <script data-goatcounter="https://telesme.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="site.js?v=1" defer></script>
 </body>
 </html>
