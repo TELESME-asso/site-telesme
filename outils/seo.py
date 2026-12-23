@@ -27,7 +27,7 @@ ORGA = {
     "@id": SITE + "/#association",
     "name": "TELESME",
     "alternateName": "Association TELESME",
-    "description": "Association nationale de promotion et de développement des soins palliatifs, basée en Moselle.",
+    "description": "Association de promotion et de développement des soins palliatifs. Ressources pour toute la France, actions de terrain en Moselle.",
     "url": SITE + "/",
     "logo": SITE + "/images/logo.png",
     "email": "contact@telesme.fr",
@@ -58,13 +58,13 @@ WEBINAIRE = {
 
 # Titres retravaillés (mots que les gens cherchent : soins palliatifs, Moselle, webinaire…)
 TITRES = {
-    "index.html": "TELESME – Soins palliatifs en Moselle-Est | Les soins palliatifs au cœur de la vie",
+    "index.html": "TELESME – Soins palliatifs : s'informer partout en France, agir en Moselle",
     "prendre-soin.html": "Webinaires « Prendre soin » sur les soins palliatifs – TELESME",
     "contact.html": "Contact – TELESME, association de soins palliatifs (Moselle)",
     "ressources.html": "Ressources sur les soins palliatifs et la fin de vie – TELESME",
 }
 DESCRIPTIONS = {
-    "contact.html": "Contacter l'association TELESME (soins palliatifs, Moselle-Est) : hôpital de Freyming-Merlebach, 2 rue de France, 57800 Freyming-Merlebach, contact@telesme.fr.",
+    "contact.html": "Contacter l'association TELESME (soins palliatifs) : hôpital de Freyming-Merlebach, 2 rue de France, 57800 Freyming-Merlebach, contact@telesme.fr.",
 }
 
 T_COUL = {"Lois et décrets": "#9A4410", "Recommandations": "#0b5d63", "Études et pratiques": "#16213D", "Actualité régionale": "#C2560F"}
