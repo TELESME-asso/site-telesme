@@ -1,5 +1,13 @@
 [
 {
+"date": "2026-12-18",
+"theme": "Actualité régionale",
+"titre": "Reims : une conférence sur la fin de vie le 12 janvier 2027",
+"texte": "« La fin de vie : un autre regard » : mardi 12 janvier 2027 à 18 h 30, à la Maison du Chemin Vert, 11 place du 11 Novembre à Reims. Un prêtre, un cancérologue, un médecin de soins palliatifs et un philosophe répondront d'abord aux questions de jeunes adultes, puis à celles du public. L'entrée est gratuite, sur réservation.",
+"source": "CARGESP, cellule régionale de soins palliatifs du Grand Est",
+"url": "https://www.soinspalliatifs-grandest.fr/12-janvier-2027-une-conference-pour-ouvrir-le-dialogue-sur-la-fin-de-vie"
+},
+{
 "date": "2026-12-16",
 "theme": "Recommandations",
 "titre": "Aide à mourir : la SFAP critique les recommandations de la HAS",
@@ -64,6 +72,14 @@
 "texte": "La Haute Autorité de santé a rendu le 19 novembre ses recommandations de bonnes pratiques prévues par la loi du 18 août 2026. Elles précisent les substances retenues par voie orale et intraveineuse, la préparation par les pharmacies hospitalières sous forme de mallettes standardisées, et le rôle des professionnels lorsque la personne ne peut pas s'administrer elle-même le produit. La HAS insiste sur la vérification de la volonté du patient, la formation et le soutien psychologique des soignants. Un projet de décret doit encore préciser le circuit pharmaceutique et l'application de la clause de conscience.",
 "source": "Ordre national des pharmaciens",
 "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/les-actualites/substances-letales-pour-l-aide-a-mourir-recommandations-de-la-has"
+},
+{
+"date": "2026-11-17",
+"theme": "Actualité régionale",
+"titre": "Télépallia : un avis spécialisé à distance pour les soignants du Grand Est",
+"texte": "Vous suivez un patient et une question vous arrête : un symptôme qui résiste, un traitement à ajuster, une fin de vie à organiser à domicile ? Les médecins généralistes libéraux et les infirmiers du Grand Est peuvent solliciter Télépallia. La demande se dépose sur la plateforme Omnidoc, et un médecin de soins palliatifs de la région y répond. Le service convient aux situations qui peuvent attendre 24 à 72 heures. Si la réponse ne peut pas attendre, appelez en journée l'équipe mobile de votre secteur. La nuit, le week-end et les jours fériés, appelez l'astreinte de soins palliatifs (en Lorraine : 03 76 21 21 50, ligne réservée aux professionnels). Télépallia est porté par la CARGESP, la cellule régionale de soins palliatifs du Grand Est.",
+"source": "CARGESP",
+"url": "https://www.soinspalliatifs-grandest.fr/outil-telepallia-un-avis-expert-en-soins-palliatifs-portee-de-clic-pour-les-professionnels-de-sante"
 },
 {
 "date": "2026-11-05",
