@@ -149,7 +149,7 @@ def ancres(s):
 
 RUBRIQUES = {"index.html": "Accueil", "soins-palliatifs.html": "Les soins palliatifs", "professionnels.html": "Professionnels",
              "structures.html": "Trouver une structure", "prendre-soin.html": "Prendre soin", "actualites.html": "Actualités",
-             "ressources.html": "Ressources", "association.html": "L'association", "contact.html": "Contact",
+             "ressources.html": "Ressources", "association.html": "L'association", "presse-souvenirs.html": "Presse et souvenirs", "contact.html": "Contact",
              "aidants.html": "Aidants et deuil", "soutenez-nous.html": "Nous soutenir", "mentions-legales.html": "Mentions légales"}
 
 

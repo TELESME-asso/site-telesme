@@ -10,7 +10,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Manrope:wght@400;500;600;700;800&family=Pinyon+Script&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=12">
+<link rel="stylesheet" href="style.css?v=13">
 <!--seo-->
 <link rel="canonical" href="https://www.telesme.fr/">
 <meta property="og:type" content="website">
@@ -36,7 +36,7 @@
 <script>(function(){var d=document.documentElement,b=document.querySelector('.menu-toggle'),n=document.getElementById('menu-principal');if(!b||!n)return;d.classList.add('menu-js');function f(o){n.classList.toggle('open',o);b.setAttribute('aria-expanded',o?'true':'false');b.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu')}b.addEventListener('click',function(){f(b.getAttribute('aria-expanded')!=='true')});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&n.classList.contains('open')){f(false);b.focus()}});n.addEventListener('click',function(e){if(e.target.closest('a'))f(false)})})()</script>
 <main>
 <!-- À LA UNE : bandeau de message important. Chaque message s'affiche entre data-debut (inclus) et data-fin (exclu), heure de Paris. Sans message en cours, le bandeau affiche l'actualité choisie dans actualites.json : "une":true (la plus importante), sinon la plus récente. "une":"prioritaire" passe devant les messages datés. Titre court facultatif : "une_titre". Voir actus.js. -->
-<aside class="une" data-fin="2027-01-04T00:00:00+01:00" aria-label="À la une"><a href="association.html#santa-pallia-house"><img src="images/une-santa-pallia.jpg" width="44" height="44" alt=""><span class="une-tag">À la une</span><span class="une-txt"><strong>Santa Pallia House</strong>, le conte de Noël de l'équipe mobile de soins palliatifs</span><span class="une-go" aria-hidden="true">→</span></a></aside>
+<aside class="une" data-fin="2027-01-04T00:00:00+01:00" aria-label="À la une"><a href="presse-souvenirs.html#santa-pallia-house"><img src="images/une-santa-pallia.jpg" width="44" height="44" alt=""><span class="une-tag">À la une</span><span class="une-txt"><strong>Santa Pallia House</strong>, le conte de Noël de l'équipe mobile de soins palliatifs</span><span class="une-go" aria-hidden="true">→</span></a></aside>
 <aside class="une" data-debut="2027-01-04T00:00:00+01:00" data-fin="2027-01-22T13:45:00+01:00" aria-label="À la une" hidden><a href="https://zoom.us/meeting/register/wS8vkWDdQEW8h6d-DPtrFA"><span class="une-jour" aria-hidden="true">22</span><span class="une-tag">À la une</span><span class="une-txt"><strong>Webinaire du 22 janvier avec le Pr Éric Fiat</strong>&nbsp;: «&nbsp;Et maintenant, que vais-je faire&nbsp;?&nbsp;» Inscription gratuite</span><span class="une-go" aria-hidden="true">→</span></a></aside>
 <script>document.querySelectorAll(".une").forEach(u=>{const n=Date.now(),d=u.dataset;u.hidden=!!(d.debut&&n<Date.parse(d.debut)||d.fin&&n>=Date.parse(d.fin))})</script>
 <aside class="une" id="une-actu" aria-label="À la une" hidden><a href="actualites.html#une"><span class="une-tag">À la une</span><span class="une-txt"></span><span class="une-go" aria-hidden="true">→</span></a></aside>
