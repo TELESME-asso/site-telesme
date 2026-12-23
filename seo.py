@@ -7,6 +7,7 @@ SEO de telesme.fr
 - écrit en dur dans les pages les actualités tirées de actualites.json
   (accueil : 3 dernières ; page Actualités : toutes), pour que Google les lise ;
 - met à jour sitemap.xml (date de dernière modification) ;
+- écrit dans formation.html les diplômes tirés de formations.json ;
 - écrit recherche.json, l'index de la recherche du site (lu par site.js).
 
 À relancer après chaque modification d'une page ou de actualites.json :
@@ -147,7 +148,7 @@ def ancres(s):
     return re.sub(r'(<div class="card" id="f-[^"]+"><h[34]) id="t-[^"]+"', r"\1", s)
 
 
-RUBRIQUES = {"index.html": "Accueil", "soins-palliatifs.html": "Les soins palliatifs", "professionnels.html": "Professionnels",
+RUBRIQUES = {"index.html": "Accueil", "soins-palliatifs.html": "Les soins palliatifs", "professionnels.html": "Professionnels", "formation.html": "Se former",
              "structures.html": "Trouver une structure", "prendre-soin.html": "Prendre soin", "actualites.html": "Actualités",
              "ressources.html": "Ressources", "association.html": "L'association", "presse-souvenirs.html": "Presse et souvenirs", "contact.html": "Contact",
              "aidants.html": "Aidants et deuil", "soutenez-nous.html": "Nous soutenir", "mentions-legales.html": "Mentions légales"}
@@ -168,7 +169,7 @@ class Index(HTMLParser):
         if t in self.VIDES:
             self.handle_data(" ")
             return
-        muet = t in ("script", "style", "button", "form", "svg") or "conte-texte" in c or a.get("id") == "actus" or "une" in c or "portes" in c
+        muet = t in ("script", "style", "button", "form", "svg") or "conte-texte" in c or a.get("id") == "actus" or "une" in c or "portes" in c or "dipl" in c
         self.pile.append((t, a.get("id"), muet, "docs" in c))
         if t == "main":
             self.dans = True
@@ -218,7 +219,38 @@ class Index(HTMLParser):
                 self.cur["tel"][0] = d.strip()
 
 
-def recherche(pages, actus):
+THEMES = [("palliatif", "Soins palliatifs", "DU et DIU, dans toutes les régions"),
+          ("douleur", "Douleur", "Capacités pour les médecins, DU et DIU pour tous les soignants"),
+          ("enfant", "Enfant", "Douleur et soins palliatifs pédiatriques"),
+          ("deuil", "Deuil, aidants et soins de support", "Accompagner les endeuillés et les proches"),
+          ("ethique", "Éthique et fin de vie", "Réfléchir et décider en équipe"),
+          ("master", "Masters et internat", "Recherche, encadrement, formation des internes")]
+
+
+def formations():
+    """Lit formations.json, donne une adresse à chaque diplôme et l'écrit dans formation.html."""
+    f = ROOT / "formation.html"
+    lst = json.loads((ROOT / "formations.json").read_text("utf-8"))
+    vus = {}
+    out = []
+    for cle, titre, sous in THEMES:
+        l = [x for x in lst if x["theme"] == cle]
+        o = []
+        for x in l:
+            i = "d-" + slug(x["type"] + " " + x["titre"] + " " + x["liens"][0]["lieu"])[:60]
+            vus[i] = vus.get(i, 0) + 1
+            x["id"] = i + (f"-{vus[i]}" if vus[i] > 1 else "")
+            o.append(f'<li id="{x["id"]}" data-r="{e("|".join(x["regions"]))}"><span class="typ">{e(x["type"])}</span><strong>{e(x["titre"])}</strong>'
+                     + (f'<p>{e(x["note"])}</p>' if x["note"] else "") + (f'<p class="etat">{e(x["etat"])}</p>' if x["etat"] else "")
+                     + '<div class="lieux">' + "".join(f'<a href="{e(y["url"])}" target="_blank" rel="noopener">{e(y["lieu"])}</a>' for y in x["liens"]) + "</div></li>")
+        out.append(f'<details class="pli" id="{cle}"><summary><div><h2>{e(titre)}</h2><small>{e(sous)} · {len(l)} formations</small></div></summary><div>\n<ul class="dipl">\n' + "\n".join(o) + "\n</ul>\n</div></details>")
+    s = f.read_text("utf-8")
+    s = re.sub(r"<!--formations-->.*?<!--/formations-->", lambda m: "<!--formations-->\n" + "\n".join(out) + "\n<!--/formations-->", s, flags=re.S)
+    f.write_text(s, "utf-8")
+    return lst
+
+
+def recherche(pages, actus, diplomes):
     net = lambda s: re.sub(r"\s+", " ", s).replace(" ,", ",").replace(" .", ".").strip()
     idx = []
     for page in pages:
@@ -242,6 +274,9 @@ def recherche(pages, actus):
             if x.get("tel") and x["tel"][0]:
                 o["tel"] = x["tel"]
             idx.append(o)
+    for x in diplomes:
+        lieux = ", ".join(y["lieu"] for y in x["liens"])
+        idx.append({"t": f'{x["type"]} {x["titre"]}', "x": lieux + ". " + " ".join(filter(None, [x["note"], x["etat"], ", ".join(x["regions"])])), "u": "formation.html#" + x["id"], "r": "Se former · " + lieux, "p": -1})
     for n in actus:
         idx.append({"t": n["titre"], "x": n["texte"][:700], "u": "actualites.html#" + n["ancre"], "r": "Actualité · " + fdate(n["date"])})
     (ROOT / "recherche.json").write_text(json.dumps(idx, ensure_ascii=False, separators=(",", ":")) + "\n", "utf-8")
@@ -254,6 +289,7 @@ def main():
     for n in actus:  # même adresse que dans actus.js : a-date, puis a-date-2 le même jour
         k = vues[n["date"]] = vues.get(n["date"], 0) + 1
         n["ancre"] = "a-" + n["date"] + (f"-{k}" if k > 1 else "")
+    diplomes = formations()
     pages = sorted(p.name for p in ROOT.glob("*.html"))
     for page in pages:
         f = ROOT / page
@@ -276,7 +312,7 @@ def main():
         s = ancres(s)
         f.write_text(s, "utf-8")
         print("✓", page)
-    recherche(pages, actus)
+    recherche(pages, actus, diplomes)
 
     # sitemap : date de dernière modification de chaque page (git), sinon aujourd'hui
     def lastmod(p):

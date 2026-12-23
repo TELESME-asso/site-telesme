@@ -278,3 +278,22 @@ a.chip:hover{border-color:var(--or)}
 #actions,#convivialite,#presse,#soutenir{scroll-margin-top:60px}
 #images{scroll-margin-top:60px}
 @media(max-width:640px){.mosaique{grid-template-columns:repeat(2,minmax(0,1fr))}.mosaique .photo{border-radius:12px}}
+/* Page Se former */
+.form-filtre{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 14px;max-width:680px;margin-top:20px}
+.form-filtre[hidden]{display:none}
+.form-filtre label{font-weight:700;font-size:14.5px}
+.form-filtre label:first-of-type{grid-area:1/1}.form-filtre select{grid-area:2/1}.form-filtre label:last-of-type{grid-area:1/2}.form-filtre input{grid-area:2/2}
+.form-filtre select,.form-filtre input{font:inherit;width:100%;height:50px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink)}
+.form-filtre select:focus,.form-filtre input:focus{outline:2px solid var(--or);outline-offset:1px}
+.dipl{list-style:none;margin:0;padding:0}
+.dipl li{padding:16px 0;border-top:1px solid var(--line);scroll-margin-top:120px}
+.dipl li[hidden]{display:none}
+.dipl li:target{box-shadow:-10px 0 0 var(--bg),-13px 0 0 var(--or)}
+.dipl strong{font-size:17px;line-height:1.35}
+.dipl .typ{display:inline-block;background:var(--navy);color:#fff;font-size:12.5px;font-weight:700;padding:2px 9px;border-radius:6px;margin-right:8px;vertical-align:2px}
+.dipl p{margin:4px 0 0;font-size:15px;color:var(--soft)}
+.dipl .etat{color:var(--br);font-weight:700}
+.dipl .lieux{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.dipl .lieux a{padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);font-weight:600;font-size:14.5px;text-decoration:none}
+.dipl .lieux a:hover{border-color:var(--or)}
+@media(max-width:640px){.form-filtre{display:flex;flex-direction:column}.form-filtre label:last-of-type{margin-top:8px}}
