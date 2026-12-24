@@ -40,6 +40,19 @@
 <aside class="une" data-debut="2027-01-04T00:00:00+01:00" data-fin="2027-01-22T13:45:00+01:00" aria-label="À la une" hidden><a href="https://zoom.us/meeting/register/wS8vkWDdQEW8h6d-DPtrFA"><span class="une-jour" aria-hidden="true">22</span><span class="une-tag">À la une</span><span class="une-txt"><strong>Webinaire du 22 janvier avec le Pr Éric Fiat</strong>&nbsp;: «&nbsp;Et maintenant, que vais-je faire&nbsp;?&nbsp;» Inscription gratuite</span><span class="une-go" aria-hidden="true">→</span></a></aside>
 <script>document.querySelectorAll(".une").forEach(u=>{const n=Date.now(),d=u.dataset;u.hidden=!!(d.debut&&n<Date.parse(d.debut)||d.fin&&n>=Date.parse(d.fin))})</script>
 <aside class="une" id="une-actu" aria-label="À la une" hidden><a href="actualites.html#une"><span class="une-tag">À la une</span><span class="une-txt"></span><span class="une-go" aria-hidden="true">→</span></a></aside>
+<!-- MESSAGE DE NOËL : affiché jusqu'au 4 janvier 2027 (exclu), puis masqué automatiquement. Bloc à supprimer ensuite. -->
+<style>.noel .wrap{align-items:center}.noel .photo{height:auto;aspect-ratio:16/9;object-position:100% 50%}.noel h2{font-style:italic}.noel .gestes{font-family:Newsreader,Georgia,serif;font-size:21px;line-height:1.5;color:#F5A23C}.noel .voeux{color:#fff;font-weight:600;margin:0}.noel[hidden]{display:none}</style>
+<section class="band tight dark noel" id="noel" data-fin="2027-01-04T00:00:00+01:00" aria-labelledby="noel-t"><div class="wrap split">
+<img class="photo" src="images/noel-presence.webp" width="1254" height="554" alt="Deux mains entourent celle d'une personne âgée, à la lueur d'une bougie de Noël">
+<div>
+<h2 id="noel-t">Le plus beau des cadeaux est parfois une présence.</h2>
+<p class="gestes">Une main que l'on tient.<br>Un regard échangé.<br>Un silence partagé.<br>Du temps que l'on offre.</p>
+<p>En cette période de Noël, nos pensées vont aux personnes malades, à leurs proches et à celles et ceux qui vivent l'absence d'un être cher. Elles vont aussi aux soignants, aux équipes médico-sociales, aux bénévoles et aux aidants qui, pendant les fêtes, continuent de prendre soin des autres.</p>
+<p>Parce que soigner, c'est aussi savoir être là.</p>
+<p class="voeux">Toute l'équipe de TELESME vous souhaite des fêtes aussi douces et sereines que possible.</p>
+</div>
+</div></section>
+<script>(function(){var n=document.getElementById("noel");n.hidden=Date.now()>=Date.parse(n.dataset.fin)})()</script>
 <section class="band hero"><div class="wrap">
 <div>
 <h1>Les soins palliatifs nous concernent tous.</h1>
