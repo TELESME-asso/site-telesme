@@ -297,3 +297,24 @@ a.chip:hover{border-color:var(--or)}
 .dipl .lieux a{padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--paper);font-weight:600;font-size:14.5px;text-decoration:none}
 .dipl .lieux a:hover{border-color:var(--or)}
 @media(max-width:640px){.form-filtre{display:flex;flex-direction:column}.form-filtre label:last-of-type{margin-top:8px}}
+/* Page Aides et formulaire des associations */
+.aide-fort{color:var(--br);font-weight:800;margin-bottom:8px}
+.ref{max-width:760px}
+.ref fieldset{border:0;border-top:1px solid var(--line);margin:0 0 26px;padding:18px 0 0}
+.ref legend{font:500 25px/1.2 Newsreader,serif;padding:0 14px 0 0}
+.ref label{display:block;font-weight:700;font-size:15px;margin:14px 0 5px}
+.ref input:not([type=checkbox]):not([type=radio]),.ref textarea{font:inherit;width:100%;padding:12px 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+.ref input:focus-visible,.ref textarea:focus-visible{outline:2px solid var(--or);outline-offset:1px}
+.ref-duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 18px}
+.ref-choix{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}
+.ref-choix label{display:inline-flex;align-items:center;gap:8px;margin:0;padding:9px 15px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-weight:600;cursor:pointer}
+.ref-choix label:has(:checked){border-color:var(--or);background:var(--tint)}
+.ref input[type=checkbox],.ref input[type=radio]{accent-color:#C2560F;width:18px;height:18px;flex:none;margin:0}
+.ref .ref-ok{display:flex;gap:11px;align-items:flex-start;font-weight:500;line-height:1.5}
+.ref .ref-ok input{margin-top:3px}
+.ref-aide{color:var(--soft);font-size:15px;margin:6px 0 0}
+.ref button{border:0;cursor:pointer;font-family:inherit}
+.ref button.ghost{background:transparent;border:1.5px solid currentColor;margin-top:12px}
+.ref-fin{margin-top:24px;padding:22px;border-radius:16px;background:var(--tint)}
+.ref-fin[hidden]{display:none}
+@media(max-width:640px){.ref-duo{grid-template-columns:minmax(0,1fr)}}
